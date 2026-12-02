@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Restrictions to files over 10M
+find . -type f -size +10M
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment Files
+.env
+.env.*
+
+# Credentials
+credentials.json
+secrets.json
+*.key
+*.pem
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Large datasets
+*.zip
+*.tar
+*.gz
+
+# Temporary files
+*.tmp
