@@ -1,5 +1,5 @@
 # Penguins Analysis
-This project extracts and reviews information from penguins in terms of their beak sizes and comparing each one in the DataFrame table. This information was collected from over 200 penguins.
+This project extracts and reviews information from penguins in terms of their beak sizes and comparing each one in the DataFrame table. This information was collected from over 344 penguins. This would review information about the penguins' body mass, gender, bill length, bill depth, and flipper length of these 344 penguins.
 
 ## Analysis Question
 Does bill length, bill depth, or flipper length affect the body mass of the penguin?
