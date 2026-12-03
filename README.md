@@ -1,2 +1,13 @@
-# portfolio-project
-This is a repository. This project extracts information from penguins in terms of their beak sizes and comparing each one in the DataFrame table. This information was collected from over 200 penguins.
+# Penguins Analysis
+This project extracts and reviews information from penguins in terms of their beak sizes and comparing each one in the DataFrame table. This information was collected from over 200 penguins.
+
+## Analysis Question
+Does bill length, bill depth, or flipper length affect the body mass of the penguin?
+
+## Project contents and files
+`data/raw/`
+`notebppls/analysis.ipynb`
+`output/figures/`
+
+## Assistance
+I used Copilot to help with some of the code and troubleshooting. Even though some of the code might be generated with Copilot, I did some of the code by myself as well.
