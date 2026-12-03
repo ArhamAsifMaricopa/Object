@@ -6,8 +6,10 @@ Does bill length, bill depth, or flipper length affect the body mass of the peng
 
 ## Project contents and files
 `data/raw/`
-`notebppls/analysis.ipynb`
+`notebooks/analysis.ipynb`
 `output/figures/`
 
 ## Assistance
-I used Copilot to help with some of the code and troubleshooting. Even though some of the code might be generated with Copilot, I did some of the code by myself as well.
+I used Copilot to help with some of the code and troubleshooting. Even though some of the code might be generated with Copilot, I did some of the code by myself as well. I am not paying money to upgrade the Copilot.
+
+"I am Microsoft Copilot powered by the GPT-5 chat model." - Copilot
