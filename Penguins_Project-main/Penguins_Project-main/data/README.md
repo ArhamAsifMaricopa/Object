@@ -1,1 +1,4 @@
-# I took some of the data and code from Copilot and I did the rest by myself. I accessed it on November 30, 2026 with limits restricting any data or file above 10 MB. 
+### Assistance
+
+I used Copilot to help with some of the code and troubleshooting. Even though some of the code might be generated with Copilot, I did some of the code by myself as well. I accessed this on November 30, 2026. I am using Microsoft Copilot powered by the GPT-5 chat model. I am not paying money to upgrade the Copilot, so I am using the free tier. I am using the Microsoft Copilot, not the Github Copilot. The limits are that I do not have access to the most advanced models currently during high demand, and I have a limit on the amount of images I can generate in a certain period of time, although the number depends. I am being honest here, but I write most of the code and answers all by myself, which is personal information, without the use of AI and I only use Copilot under difficult parts or troubleshooting.
+
