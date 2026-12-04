@@ -1,0 +1,352 @@
+[
+  {
+    "product_id":1,
+    "name":"Ultra Panel 1",
+    "category":"Safety",
+    "unit_price":237.89,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":2,
+    "name":"Ultra Cable 2",
+    "category":"Materials",
+    "unit_price":30.43,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":3,
+    "name":"Lite Adapter 3",
+    "category":"Hardware",
+    "unit_price":198.82,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":4,
+    "name":"Max Panel 4",
+    "category":"Electronics",
+    "unit_price":145.73,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":5,
+    "name":"Pro Switch 5",
+    "category":"Safety",
+    "unit_price":142.52,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":6,
+    "name":"Pro Bracket 6",
+    "category":"Hardware",
+    "unit_price":224.72,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":7,
+    "name":"Pro Sensor 7",
+    "category":"Electronics",
+    "unit_price":15.17,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":8,
+    "name":"Pro Cable 8",
+    "category":"Hardware",
+    "unit_price":172.34,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":9,
+    "name":"Ultra Mount 9",
+    "category":"Hardware",
+    "unit_price":171.93,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":10,
+    "name":"Pro Bracket 10",
+    "category":"Safety",
+    "unit_price":37.38,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":11,
+    "name":"Mini Switch 11",
+    "category":"Electronics",
+    "unit_price":176.83,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":12,
+    "name":"Mini Mount 12",
+    "category":"Tools",
+    "unit_price":105.83,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":13,
+    "name":"Max Adapter 13",
+    "category":"Safety",
+    "unit_price":120.56,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":14,
+    "name":"Lite Gadget 14",
+    "category":"Electronics",
+    "unit_price":111.65,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":15,
+    "name":"Ultra Panel 15",
+    "category":"Tools",
+    "unit_price":116.05,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":16,
+    "name":"Ultra Switch 16",
+    "category":"Electronics",
+    "unit_price":143.73,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":17,
+    "name":"Lite Cable 17",
+    "category":"Safety",
+    "unit_price":92.33,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":18,
+    "name":"Pro Switch 18",
+    "category":"Electronics",
+    "unit_price":247.29,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":19,
+    "name":"Max Widget 19",
+    "category":"Safety",
+    "unit_price":149.16,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":20,
+    "name":"Mini Mount 20",
+    "category":"Tools",
+    "unit_price":237.6,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":21,
+    "name":"Mini Panel 21",
+    "category":"Materials",
+    "unit_price":21.93,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":22,
+    "name":"Ultra Module 22",
+    "category":"Materials",
+    "unit_price":66.3,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":23,
+    "name":"Pro Mount 23",
+    "category":"Tools",
+    "unit_price":153.53,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":24,
+    "name":"Ultra Bracket 24",
+    "category":"Materials",
+    "unit_price":5.45,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":25,
+    "name":"Mini Panel 25",
+    "category":"Electronics",
+    "unit_price":11.44,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":26,
+    "name":"Pro Panel 26",
+    "category":"Materials",
+    "unit_price":5.21,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":27,
+    "name":"Pro Widget 27",
+    "category":"Materials",
+    "unit_price":203.54,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":28,
+    "name":"Max Adapter 28",
+    "category":"Electronics",
+    "unit_price":188.73,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":29,
+    "name":"Lite Bracket 29",
+    "category":"Materials",
+    "unit_price":127.25,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":30,
+    "name":"Pro Switch 30",
+    "category":"Electronics",
+    "unit_price":149.23,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":31,
+    "name":"Ultra Bracket 31",
+    "category":"Hardware",
+    "unit_price":149.53,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":32,
+    "name":"Max Cable 32",
+    "category":"Tools",
+    "unit_price":26.24,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":33,
+    "name":"Mini Switch 33",
+    "category":"Hardware",
+    "unit_price":140.4,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":34,
+    "name":"Max Switch 34",
+    "category":"Safety",
+    "unit_price":221.7,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":35,
+    "name":"Ultra Widget 35",
+    "category":"Electronics",
+    "unit_price":19.15,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":36,
+    "name":"Ultra Switch 36",
+    "category":"Hardware",
+    "unit_price":74.77,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":37,
+    "name":"Max Cable 37",
+    "category":"Electronics",
+    "unit_price":51.54,
+    "supplier":"Valley Wholesale"
+  },
+  {
+    "product_id":38,
+    "name":"Ultra Module 38",
+    "category":"Tools",
+    "unit_price":111.42,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":39,
+    "name":"Lite Sensor 39",
+    "category":"Safety",
+    "unit_price":113.41,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":40,
+    "name":"Lite Adapter 40",
+    "category":"Safety",
+    "unit_price":215.7,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":41,
+    "name":"Ultra Cable 41",
+    "category":"Safety",
+    "unit_price":159.36,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":42,
+    "name":"Max Switch 42",
+    "category":"Electronics",
+    "unit_price":178.25,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":43,
+    "name":"Pro Module 43",
+    "category":"Tools",
+    "unit_price":165.19,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":44,
+    "name":"Max Cable 44",
+    "category":"Hardware",
+    "unit_price":20.17,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":45,
+    "name":"Pro Panel 45",
+    "category":"Tools",
+    "unit_price":220.84,
+    "supplier":"Desert Distributors"
+  },
+  {
+    "product_id":46,
+    "name":"Mini Sensor 46",
+    "category":"Tools",
+    "unit_price":215.3,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":47,
+    "name":"Lite Widget 47",
+    "category":"Hardware",
+    "unit_price":203.12,
+    "supplier":"Acme Supply"
+  },
+  {
+    "product_id":48,
+    "name":"Max Adapter 48",
+    "category":"Tools",
+    "unit_price":117.82,
+    "supplier":"Cactus Corp"
+  },
+  {
+    "product_id":49,
+    "name":"Ultra Adapter 49",
+    "category":"Tools",
+    "unit_price":111.76,
+    "supplier":"Northline Trading"
+  },
+  {
+    "product_id":50,
+    "name":"Mini Sensor 50",
+    "category":"Tools",
+    "unit_price":83.87,
+    "supplier":"Acme Supply"
+  }
+]

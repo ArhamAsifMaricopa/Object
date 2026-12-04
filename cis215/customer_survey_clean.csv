@@ -1,0 +1,76 @@
+Response_ID,Response_Date,Customer_Name,Age,Satisfaction,Store_Location,Would_Recommend,Age_Group,Weekday
+1026,2026-03-08,  Denise Kim,74.0,4.0,downtown,yes,Over 60,2026-03-08
+1056,2026-02-05,  Diego Jackson,29.0,1.0, Downtown,no,18-30,2026-02-05
+1051,2026-03-30,ADRIAN BAKER,66.0,1.0,Airport,yes,Over 60,2026-03-30
+1004,2026-04-22,DANIELA DAVIS,21.0,5.0,AIRPORT,YES,18-30,2026-04-22
+1029,2026-02-19,zoe martinez,66.0,3.0,Airport,YES,Over 60,2026-02-19
+1057,2026-04-02,GRACE WASHINGTON,33.0,4.0,AIRPORT,no,31-45,2026-04-02
+1023,2026-04-07,LEO BAKER,33.0,4.0,AIRPORT,No,31-45,2026-04-07
+1009,2026-04-16,Alejandra Chen  ,50.0,5.0,Mall,No,46-60,2026-04-16
+1031,2026-03-24,  Miguel Hernandez,,4.0,AIRPORT,Yes,Over 60,2026-03-24
+1050,2026-04-17,Zoe Jackson,66.0,5.0,mall  ,YES,Over 60,2026-04-17
+1019,2026-03-15,omar garcia,70.0,5.0,mall  ,yes,Over 60,2026-03-15
+1043,2026-04-18,Brianna Anderson,19.0,2.0,AIRPORT,no,18-30,2026-04-18
+1060,2026-03-16,Logan Lee,55.0,3.0,Mall,No,46-60,2026-03-16
+1048,2026-03-18,,59.0,4.0,mall  ,YES,46-60,2026-03-18
+1013,2026-03-22,Marcus Patel  ,62.0,5.0, Downtown,yes,Over 60,2026-03-22
+1005,2026-04-14,,27.0,5.0,Downtown,Yes,18-30,2026-04-14
+1062,2026-04-29,Priya Davis  ,63.0,5.0, Downtown,yes,Over 60,2026-04-29
+1035,2026-04-09,DIEGO SMITH,52.0,5.0,AIRPORT,YES,46-60,2026-04-09
+1065,2026-02-19,Hector Martinez  ,48.0,4.0,Downtown,YES,46-60,2026-02-19
+1008,2026-03-06,Lucia Anderson,,1.0, Downtown,No,Over 60,2026-03-06
+1014,2026-04-28,DENISE GARCIA,75.0,4.0, Downtown,yes,Over 60,2026-04-28
+1036,2026-04-23,Alejandra Nguyen,55.0,4.0,downtown,yes,46-60,2026-04-23
+1075,2026-03-28,Naomi Anderson  ,61.0,5.0,mall  ,No,Over 60,2026-03-28
+1010,2026-04-25,Elena Lee  ,43.0,5.0,downtown,yes,31-45,2026-04-25
+1016,2026-04-10,Carmen Williams  ,,3.0,mall  ,yes,Over 60,2026-04-10
+1054,2026-02-07,  Emily Jackson,65.0,5.0,Mall,yes,Over 60,2026-02-07
+1001,2026-04-22,Emmanuel Smith,62.0,5.0,Mall,yes,Over 60,2026-04-22
+1041,2026-02-11,Grace Davis  ,55.0,3.0,downtown,Yes,46-60,2026-02-11
+1044,2026-02-28,Priya Martinez  ,38.0,5.0,Downtown,Yes,31-45,2026-02-28
+1069,2026-04-22,Lucia Ramirez,65.0,1.0,mall  ,no,Over 60,2026-04-22
+1011,2026-02-25,HECTOR RAMIREZ,53.0,1.0,downtown,yes,46-60,2026-02-25
+1034,2026-04-25,  Aiden Lee,37.0,5.0,downtown,yes,31-45,2026-04-25
+1058,2026-04-04,DARIUS CHEN,66.0,5.0, Downtown,YES,Over 60,2026-04-04
+1067,2026-04-20,kai anderson,,4.0,downtown,Yes,Over 60,2026-04-20
+1059,2026-02-09,GRACE LOPEZ,,3.0,Airport,no,Over 60,2026-02-09
+1030,2026-03-29,  Jasmine Williams,18.0,3.0,mall  ,yes,18-30,2026-03-29
+1052,2026-04-21,Hector Lopez  ,21.0,1.0,Airport,Yes,18-30,2026-04-21
+1022,2026-02-25,,26.0,4.0,downtown,No,18-30,2026-02-25
+1039,2026-03-25,zoe davis,69.0,4.0,downtown,no,Over 60,2026-03-25
+1068,2026-02-08,Kai Yazzie  ,58.0,3.0,AIRPORT,Yes,46-60,2026-02-08
+1012,2026-03-24,  Rafael Patel,46.0,5.0,Mall,No,46-60,2026-03-24
+1002,2026-03-22,  Imani Smith,32.0,5.0,downtown,YES,31-45,2026-03-22
+1049,2026-04-14,BRANDON RAMIREZ,43.0,1.0,Downtown,Yes,31-45,2026-04-14
+1063,2026-04-07,ALEJANDRA FLORES,35.0,3.0,mall  ,yes,31-45,2026-04-07
+1007,2026-03-25,  Brianna Wilson,73.0,2.0,mall  ,Yes,Over 60,2026-03-25
+1045,2026-03-08,denise anderson,43.0,4.0,downtown,YES,31-45,2026-03-08
+1028,2026-04-13,Chloe Ramirez,24.0,5.0,Downtown,no,18-30,2026-04-13
+1073,2026-03-30,isaac ortiz,50.0,2.0, Downtown,yes,46-60,2026-03-30
+1047,2026-02-07,Gabriel Torres,40.0,5.0,mall  ,No,31-45,2026-02-07
+1011,2026-02-25,HECTOR RAMIREZ,53.0,1.0,downtown,yes,46-60,2026-02-25
+1026,2026-03-08,  Denise Kim,74.0,4.0,downtown,yes,Over 60,2026-03-08
+1070,2026-02-12,  Adrian Baker,45.0,3.0,AIRPORT,yes,31-45,2026-02-12
+1038,2026-02-21,Emily Martinez  ,22.0,5.0,Mall,Yes,18-30,2026-02-21
+1021,2026-03-21,Mei Chen  ,23.0,3.0,Airport,No,18-30,2026-03-21
+1025,2026-03-02,liliana davis,38.0,4.0,AIRPORT,No,31-45,2026-03-02
+1064,2026-03-06,Layla Flores,55.0,4.0,Airport,Yes,46-60,2026-03-06
+1033,2026-03-11,Isaac Lee  ,46.0,5.0,Airport,yes,46-60,2026-03-11
+1066,2026-03-19,  Naomi Torres,55.0,4.0,Mall,YES,46-60,2026-03-19
+1017,2026-03-23,  Naomi Hernandez,67.0,3.0, Downtown,yes,Over 60,2026-03-23
+1006,2026-03-07,Samuel Hernandez  ,26.0,5.0,AIRPORT,No,18-30,2026-03-07
+1061,2026-02-07,Omar Lee  ,74.0,5.0, Downtown,no,Over 60,2026-02-07
+1072,2026-02-20,Diego Ortiz  ,39.0,3.0,Downtown,no,31-45,2026-02-20
+1041,2026-02-11,Grace Davis  ,55.0,3.0,downtown,Yes,46-60,2026-02-11
+1018,2026-04-29,Angel Garcia  ,56.0,4.0,mall  ,No,46-60,2026-04-29
+1040,2026-04-20,LILIANA LOPEZ,48.0,3.0,downtown,no,46-60,2026-04-20
+1055,2026-04-26,darius martinez,51.0,5.0,mall  ,YES,46-60,2026-04-26
+1042,2026-02-20,rafael torres,,4.0,AIRPORT,No,Over 60,2026-02-20
+1024,2026-02-10,  Sofia Flores,71.0,4.0,Downtown,Yes,Over 60,2026-02-10
+1074,2026-04-15,  Daniela Torres,53.0,3.0,mall  ,yes,46-60,2026-04-15
+1046,2026-04-06,Diego Martinez,24.0,2.0,Downtown,No,18-30,2026-04-06
+1056,2026-02-05,  Diego Jackson,29.0,1.0, Downtown,no,18-30,2026-02-05
+1032,2026-03-10,julia wilson,26.0,1.0, Downtown,YES,18-30,2026-03-10
+1015,2026-03-31,CHLOE WILSON,24.0,2.0,Downtown,No,18-30,2026-03-31
+1069,2026-04-22,Lucia Ramirez,65.0,1.0,mall  ,no,Over 60,2026-04-22
+1027,2026-03-02,Diego Ramirez  ,45.0,3.0,Airport,Yes,31-45,2026-03-02

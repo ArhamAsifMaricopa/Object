@@ -1,0 +1,56 @@
+student_id,first_name,major,exam_score,homework_avg,attendance_pct
+ST001,Aria,Business,95,100.0,93.5
+ST002,Hana,Nursing,91,87.5,87.5
+ST003,Layla,Engineering,88,86.0,79.9
+ST004,Adrian,Computer Science,74,78.4,93.8
+ST005,Kai,Engineering,63,53.6,89.8
+ST006,Damian,Computer Science,55,50.0,87.4
+ST007,Alejandra,Computer Science,87,100.0,100.0
+ST008,Brianna,Data Analytics,79,88.6,90.0
+ST009,Darius,Business,78,74.9,82.2
+ST010,Sofia,Computer Science,73,79.8,76.4
+ST011,Quinn,Nursing,76,77.5,80.4
+ST012,Angel,Engineering,80,82.7,90.3
+ST013,Andre,Data Analytics,82,93.0,100.0
+ST014,Tariq,Data Analytics,87,85.3,93.6
+ST015,Samuel,Business,83,93.7,91.6
+ST016,Hector,Computer Science,78,77.4,89.3
+ST017,Carmen,Nursing,71,72.4,100.0
+ST018,Zoe,Nursing,74,73.3,76.9
+ST019,Imani,Data Analytics,86,90.8,83.3
+ST020,Elena,Engineering,85,83.0,94.0
+ST021,Priya,Engineering,73,75.7,92.0
+ST022,Nina,Business,67,81.7,76.8
+ST023,Rafael,Nursing,83,93.7,75.6
+ST024,Liliana,Business,76,78.1,92.0
+ST025,Keisha,Data Analytics,70,82.3,81.9
+ST026,Aaliyah,Engineering,84,82.8,98.0
+ST027,Rosa,Computer Science,80,81.4,81.9
+ST028,Brandon,Engineering,71,72.2,75.2
+ST029,Diego,Computer Science,76,73.9,78.5
+ST030,Malik,Data Analytics,74,70.7,100.0
+ST031,Emmanuel,Nursing,61,71.9,96.4
+ST032,Fatima,Data Analytics,77,78.1,80.5
+ST033,Nathan,Business,72,82.8,100.0
+ST034,Javier,Data Analytics,79,77.4,84.0
+ST035,Amara,Data Analytics,74,69.7,100.0
+ST036,Gabriel,Data Analytics,79,79.6,89.9
+ST037,Lucia,Nursing,64,66.9,90.7
+ST038,Tessa,Data Analytics,71,69.5,91.0
+ST039,Jasmine,Engineering,67,86.3,94.4
+ST040,Ashley,Engineering,67,80.5,92.0
+ST041,Chloe,Nursing,64,72.2,93.5
+ST042,Daniela,Business,87,87.9,83.5
+ST043,Miguel,Data Analytics,83,83.2,86.1
+ST044,Aiden,Nursing,77,79.0,91.7
+ST045,Leo,Business,83,84.4,87.4
+ST046,Carlos,Business,79,88.3,91.7
+ST047,Maria,Computer Science,91,98.5,100.0
+ST048,Denise,Computer Science,64,62.3,81.6
+ST049,Logan,Data Analytics,82,89.9,82.5
+ST050,Omar,Business,79,77.5,93.6
+ST051,Emily,Business,82,84.2,89.7
+ST052,Kevin,Computer Science,88,95.8,80.0
+ST053,Julia,Data Analytics,72,80.3,84.5
+ST054,Victor,Engineering,86,97.2,79.0
+ST055,Jordan,Nursing,75,81.2,88.6

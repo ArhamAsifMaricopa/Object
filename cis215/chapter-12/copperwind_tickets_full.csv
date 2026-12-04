@@ -1,0 +1,901 @@
+ticket_id,opened_date,closed_date,category,priority,team,technician,client_id,resolution_hours,satisfaction,after_hours
+T-10001,2024-01-05,2024-01-05,Software,Medium,Deskside,Malik Johnson,C-037,2.4,2.0,False
+T-10002,2024-01-06,2024-01-06,Hardware,Low,Deskside,Ethan Cole,C-034,0.3,1.0,False
+T-10003,2024-01-06,2024-01-06,Software,Medium,Deskside,Malik Johnson,C-001,2.3,2.0,False
+T-10004,2024-01-08,2024-01-08,Hardware,High,Network Ops,Mei Lin,C-003,5.2,5.0,False
+T-10005,2024-01-09,2024-01-09,Software,Critical,Deskside,Sofia Reyes,C-040,2.5,5.0,False
+T-10006,2024-01-10,2024-01-10,Accounts,Low,Deskside,Diego Ramos,C-007,2.7,5.0,False
+T-10007,2024-01-10,2024-01-10,Hardware,Medium,Deskside,Ethan Cole,C-003,5.5,,True
+T-10008,2024-01-11,2024-01-11,Network,Medium,Network Ops,Mei Lin,C-015,2.2,5.0,False
+T-10009,2024-01-11,2024-01-12,Network,Medium,Deskside,Diego Ramos,C-004,9.2,5.0,True
+T-10010,2024-01-11,2024-01-11,Accounts,Medium,Network Ops,Mei Lin,C-006,6.2,3.0,False
+T-10011,2024-01-12,2024-01-12,Hardware,Medium,Deskside,Diego Ramos,C-012,6.0,5.0,False
+T-10012,2024-01-13,2024-01-13,Network,Medium,Deskside,Priya Sharma,C-018,3.6,4.0,False
+T-10013,2024-01-14,2024-01-14,Hardware,Low,Deskside,Diego Ramos,C-013,3.9,5.0,False
+T-10014,2024-01-15,2024-01-16,Accounts,High,Deskside,Ethan Cole,C-028,11.7,,True
+T-10015,2024-01-18,2024-01-18,Network,High,Deskside,Malik Johnson,C-004,5.7,5.0,False
+T-10016,2024-01-18,2024-01-18,Software,Low,Network Ops,Amara Okafor,C-014,1.7,5.0,True
+T-10017,2024-01-19,2024-01-19,Network,Low,Network Ops,Mei Lin,C-023,2.3,3.0,False
+T-10018,2024-01-21,2024-01-21,Network,Medium,Deskside,Sofia Reyes,C-003,2.1,3.0,False
+T-10019,2024-01-21,2024-01-21,Software,Low,Deskside,Ethan Cole,C-015,2.6,5.0,False
+T-10020,2024-01-23,2024-01-23,Security,High,Deskside,Malik Johnson,C-031,1.4,5.0,True
+T-10021,2024-01-23,2024-01-23,Network,Low,Deskside,Priya Sharma,C-004,2.4,2.0,False
+T-10022,2024-01-23,2024-01-23,Hardware,Medium,Deskside,Diego Ramos,C-011,1.5,,False
+T-10023,2024-01-27,2024-01-27,Hardware,Low,Network Ops,Naomi Redhouse,C-019,2.4,5.0,False
+T-10024,2024-01-30,2024-01-30,Hardware,Medium,Deskside,Ethan Cole,C-039,1.0,4.0,False
+T-10025,2024-01-31,2024-01-31,Network,Low,Network Ops,Naomi Redhouse,C-038,2.2,5.0,False
+T-10026,2024-02-01,2024-02-01,Security,Low,Network Ops,Naomi Redhouse,C-028,3.2,5.0,False
+T-10027,2024-02-01,2024-02-01,Software,High,Deskside,Priya Sharma,C-032,0.6,,True
+T-10028,2024-02-02,2024-02-02,Hardware,Medium,Network Ops,Mei Lin,C-017,0.7,5.0,False
+T-10029,2024-02-02,2024-02-02,Software,High,Deskside,Diego Ramos,C-019,2.1,4.0,True
+T-10030,2024-02-03,2024-02-03,Hardware,Medium,Deskside,Sofia Reyes,C-010,2.3,5.0,True
+T-10031,2024-02-05,2024-02-12,Software,Medium,Deskside,Sofia Reyes,C-035,60.0,,True
+T-10032,2024-02-05,2024-02-05,Network,Medium,Network Ops,Naomi Redhouse,C-008,6.3,5.0,True
+T-10033,2024-02-05,2024-02-05,Network,Low,Network Ops,Naomi Redhouse,C-021,3.8,5.0,True
+T-10034,2024-02-08,2024-02-08,Hardware,Low,Deskside,Ethan Cole,C-027,2.8,4.0,True
+T-10035,2024-02-08,2024-02-08,Network,Medium,Deskside,Ethan Cole,C-035,1.3,5.0,False
+T-10036,2024-02-09,2024-02-09,Software,High,Deskside,Diego Ramos,C-013,3.1,5.0,True
+T-10037,2024-02-10,2024-02-10,Accounts,Low,Deskside,Priya Sharma,C-015,1.5,5.0,False
+T-10038,2024-02-12,2024-02-12,Accounts,Critical,Network Ops,Amara Okafor,C-011,5.2,2.0,False
+T-10039,2024-02-12,2024-02-12,Hardware,High,Deskside,Ethan Cole,C-014,0.8,5.0,False
+T-10040,2024-02-13,2024-02-13,Software,Medium,Deskside,Priya Sharma,C-013,3.7,2.0,False
+T-10041,2024-02-14,2024-02-16,Hardware,Medium,Network Ops,Naomi Redhouse,C-011,20.3,4.0,True
+T-10042,2024-02-15,2024-02-15,Hardware,Medium,Deskside,Ethan Cole,C-011,1.2,3.0,False
+T-10043,2024-02-15,2024-02-15,Accounts,Medium,Deskside,Ethan Cole,C-025,1.6,3.0,False
+T-10044,2024-02-16,2024-02-16,Hardware,High,Network Ops,Naomi Redhouse,C-023,4.5,,True
+T-10045,2024-02-19,2024-02-19,Network,Medium,Deskside,Priya Sharma,C-035,1.1,5.0,False
+T-10046,2024-02-21,2024-02-21,Accounts,Medium,Network Ops,Amara Okafor,C-030,3.0,4.0,False
+T-10047,2024-02-22,2024-02-22,Software,Low,Deskside,Diego Ramos,C-003,5.3,4.0,True
+T-10048,2024-02-23,2024-02-23,Network,Low,Deskside,Sofia Reyes,C-017,4.3,4.0,False
+T-10049,2024-02-24,2024-02-24,Security,Medium,Deskside,Priya Sharma,C-004,2.6,5.0,True
+T-10050,2024-02-24,2024-02-24,Accounts,High,Network Ops,Amara Okafor,C-016,4.9,4.0,True
+T-10051,2024-02-25,2024-02-25,Software,Critical,Network Ops,Naomi Redhouse,C-010,2.6,2.0,True
+T-10052,2024-03-01,2024-03-01,Hardware,Medium,Deskside,Sofia Reyes,C-016,6.9,4.0,True
+T-10053,2024-03-01,2024-03-01,Accounts,Low,Deskside,Diego Ramos,C-034,5.4,3.0,False
+T-10054,2024-03-01,2024-03-01,Software,High,Deskside,Diego Ramos,C-002,1.1,4.0,False
+T-10055,2024-03-02,2024-03-02,Software,Medium,Deskside,Priya Sharma,C-005,0.4,5.0,False
+T-10056,2024-03-02,2024-03-02,Security,Low,Deskside,Sofia Reyes,C-035,2.7,2.0,False
+T-10057,2024-03-03,2024-03-03,Network,Medium,Deskside,Sofia Reyes,C-040,4.2,,False
+T-10058,2024-03-03,2024-03-03,Network,Medium,Network Ops,Naomi Redhouse,C-039,1.2,3.0,False
+T-10059,2024-03-04,2024-03-04,Network,Medium,Network Ops,Naomi Redhouse,C-011,4.5,4.0,False
+T-10060,2024-03-07,2024-03-07,Software,High,Deskside,Priya Sharma,C-001,4.2,5.0,False
+T-10061,2024-03-07,2024-03-10,Hardware,Low,Deskside,Malik Johnson,C-032,27.9,5.0,False
+T-10062,2024-03-07,2024-03-07,Software,Medium,Network Ops,Amara Okafor,C-034,1.2,4.0,True
+T-10063,2024-03-07,2024-03-07,Hardware,Medium,Network Ops,Amara Okafor,C-039,0.5,4.0,False
+T-10064,2024-03-08,2024-03-08,Software,Medium,Network Ops,Amara Okafor,C-030,5.0,3.0,False
+T-10065,2024-03-11,2024-03-11,Hardware,Low,Network Ops,Amara Okafor,C-023,4.1,3.0,False
+T-10066,2024-03-11,2024-03-12,Software,High,Deskside,Ethan Cole,C-017,9.0,5.0,False
+T-10067,2024-03-13,2024-03-13,Hardware,Medium,Deskside,Ethan Cole,C-030,2.0,3.0,False
+T-10068,2024-03-14,2024-03-14,Security,Critical,Deskside,Malik Johnson,C-020,5.3,5.0,False
+T-10069,2024-03-14,2024-03-14,Hardware,High,Deskside,Ethan Cole,C-035,1.1,4.0,False
+T-10070,2024-03-14,2024-03-14,Hardware,High,Deskside,Malik Johnson,C-004,2.0,1.0,False
+T-10071,2024-03-14,2024-03-14,Security,Medium,Deskside,Diego Ramos,C-033,1.2,2.0,False
+T-10072,2024-03-15,2024-03-15,Hardware,Low,Deskside,Ethan Cole,C-030,1.3,5.0,False
+T-10073,2024-03-18,2024-03-18,Software,High,Network Ops,Naomi Redhouse,C-003,7.9,5.0,False
+T-10074,2024-03-18,2024-03-18,Hardware,Low,Deskside,Malik Johnson,C-006,2.6,3.0,True
+T-10075,2024-03-22,2024-03-22,Software,High,Network Ops,Naomi Redhouse,C-028,1.4,3.0,False
+T-10076,2024-03-23,2024-03-23,Hardware,Low,Deskside,Priya Sharma,C-021,2.1,,False
+T-10077,2024-03-23,2024-03-23,Software,Low,Deskside,Ethan Cole,C-038,0.5,5.0,False
+T-10078,2024-03-24,2024-03-24,Software,Medium,Deskside,Diego Ramos,C-013,0.8,5.0,False
+T-10079,2024-03-25,2024-03-25,Software,Medium,Deskside,Priya Sharma,C-024,1.6,5.0,False
+T-10080,2024-03-26,2024-03-26,Network,Low,Deskside,Malik Johnson,C-019,6.1,5.0,True
+T-10081,2024-03-27,2024-03-27,Network,Medium,Network Ops,Amara Okafor,C-026,2.3,4.0,False
+T-10082,2024-03-27,2024-03-27,Network,Low,Network Ops,Mei Lin,C-024,4.3,4.0,True
+T-10083,2024-03-29,2024-03-29,Accounts,Low,Deskside,Diego Ramos,C-005,3.6,5.0,False
+T-10084,2024-03-29,2024-03-29,Hardware,Critical,Network Ops,Amara Okafor,C-020,2.7,5.0,False
+T-10085,2024-03-29,2024-03-29,Network,Medium,Network Ops,Mei Lin,C-018,1.3,5.0,False
+T-10086,2024-03-30,2024-03-31,Software,Medium,Network Ops,Naomi Redhouse,C-029,11.9,5.0,False
+T-10087,2024-03-30,2024-03-31,Security,Critical,Deskside,Ethan Cole,C-008,8.8,4.0,False
+T-10088,2024-03-31,2024-03-31,Hardware,Medium,Deskside,Sofia Reyes,C-030,1.9,5.0,True
+T-10089,2024-03-31,2024-03-31,Software,Low,Network Ops,Naomi Redhouse,C-016,2.0,,False
+T-10090,2024-04-01,2024-04-01,Software,High,Deskside,Ethan Cole,C-005,3.4,4.0,True
+T-10091,2024-04-01,2024-04-01,Software,Medium,Deskside,Ethan Cole,C-016,1.0,5.0,False
+T-10092,2024-04-01,2024-04-01,Security,Medium,Deskside,Sofia Reyes,C-035,4.4,4.0,False
+T-10093,2024-04-04,2024-04-04,Network,Medium,Deskside,Sofia Reyes,C-017,1.5,4.0,True
+T-10094,2024-04-06,2024-04-06,Hardware,High,Network Ops,Naomi Redhouse,C-025,7.0,1.0,False
+T-10095,2024-04-07,2024-04-08,Network,Critical,Network Ops,Naomi Redhouse,C-025,10.7,5.0,False
+T-10096,2024-04-09,2024-04-11,Software,Medium,Deskside,Priya Sharma,C-036,20.8,4.0,False
+T-10097,2024-04-09,2024-04-11,Hardware,Medium,Deskside,Malik Johnson,C-010,18.2,3.0,True
+T-10098,2024-04-09,2024-04-09,Hardware,Medium,Deskside,Diego Ramos,C-002,4.8,5.0,False
+T-10099,2024-04-10,2024-04-10,Network,Low,Deskside,Priya Sharma,C-003,4.7,5.0,True
+T-10100,2024-04-11,2024-04-11,Security,Medium,Deskside,Priya Sharma,C-025,7.1,,True
+T-10101,2024-04-13,2024-04-15,Network,Low,Deskside,Diego Ramos,C-015,16.5,,False
+T-10102,2024-04-13,2024-04-13,Hardware,Medium,Deskside,Ethan Cole,C-011,1.8,3.0,True
+T-10103,2024-04-15,2024-04-18,Accounts,High,Network Ops,Amara Okafor,C-028,30.0,2.0,False
+T-10104,2024-04-16,2024-04-16,Hardware,Medium,Deskside,Sofia Reyes,C-024,0.9,4.0,False
+T-10105,2024-04-18,2024-04-18,Network,Medium,Deskside,Sofia Reyes,C-036,1.2,,True
+T-10106,2024-04-18,2024-04-18,Hardware,Medium,Deskside,Priya Sharma,C-024,6.9,4.0,False
+T-10107,2024-04-20,2024-04-20,Network,Low,Deskside,Malik Johnson,C-009,2.7,5.0,False
+T-10108,2024-04-20,2024-04-20,Network,Medium,Network Ops,Amara Okafor,C-022,2.0,5.0,False
+T-10109,2024-04-22,2024-04-23,Software,Low,Deskside,Sofia Reyes,C-033,10.4,4.0,False
+T-10110,2024-04-23,2024-04-23,Security,Medium,Network Ops,Naomi Redhouse,C-021,6.6,5.0,False
+T-10111,2024-04-23,2024-04-23,Network,Low,Deskside,Diego Ramos,C-023,4.3,4.0,True
+T-10112,2024-04-24,2024-04-24,Network,Medium,Network Ops,Mei Lin,C-038,4.9,2.0,False
+T-10113,2024-04-24,2024-04-24,Hardware,High,Network Ops,Naomi Redhouse,C-010,3.6,1.0,False
+T-10114,2024-04-25,2024-04-25,Network,Low,Deskside,Ethan Cole,C-004,6.9,5.0,True
+T-10115,2024-04-25,2024-04-25,Hardware,Low,Deskside,Priya Sharma,C-003,5.2,4.0,True
+T-10116,2024-04-25,2024-04-25,Security,High,Network Ops,Naomi Redhouse,C-014,2.3,5.0,False
+T-10117,2024-04-27,2024-04-27,Hardware,Medium,Deskside,Malik Johnson,C-038,2.0,4.0,False
+T-10118,2024-04-27,2024-04-27,Software,Low,Deskside,Sofia Reyes,C-016,3.6,,False
+T-10119,2024-04-28,2024-04-28,Hardware,High,Deskside,Ethan Cole,C-014,0.9,5.0,False
+T-10120,2024-04-29,2024-04-29,Accounts,High,Deskside,Ethan Cole,C-021,2.5,5.0,False
+T-10121,2024-05-02,2024-05-02,Hardware,Medium,Network Ops,Naomi Redhouse,C-002,3.4,,True
+T-10122,2024-05-03,2024-05-03,Hardware,Medium,Deskside,Ethan Cole,C-017,3.5,2.0,False
+T-10123,2024-05-04,2024-05-04,Security,Medium,Deskside,Sofia Reyes,C-024,2.9,4.0,True
+T-10124,2024-05-05,2024-05-05,Software,Medium,Deskside,Sofia Reyes,C-013,3.8,1.0,False
+T-10125,2024-05-05,2024-05-05,Hardware,Medium,Network Ops,Naomi Redhouse,C-035,2.9,4.0,False
+T-10126,2024-05-05,2024-05-05,Network,Medium,Deskside,Ethan Cole,C-030,0.9,5.0,False
+T-10127,2024-05-06,2024-05-06,Security,Medium,Deskside,Malik Johnson,C-004,1.6,3.0,False
+T-10128,2024-05-06,2024-05-06,Accounts,Low,Deskside,Malik Johnson,C-037,1.3,,True
+T-10129,2024-05-06,2024-05-06,Hardware,Medium,Deskside,Diego Ramos,C-040,6.1,4.0,False
+T-10130,2024-05-08,2024-05-09,Security,Medium,Deskside,Sofia Reyes,C-006,13.4,2.0,False
+T-10131,2024-05-08,2024-05-09,Software,Medium,Deskside,Diego Ramos,C-035,13.2,4.0,False
+T-10132,2024-05-09,2024-05-09,Hardware,Medium,Deskside,Sofia Reyes,C-032,1.3,4.0,False
+T-10133,2024-05-11,2024-05-11,Hardware,Medium,Deskside,Malik Johnson,C-040,2.3,,False
+T-10134,2024-05-11,2024-05-11,Accounts,Low,Deskside,Ethan Cole,C-013,0.7,5.0,False
+T-10135,2024-05-11,2024-05-11,Hardware,Medium,Deskside,Ethan Cole,C-038,1.8,3.0,False
+T-10136,2024-05-13,2024-05-13,Network,High,Network Ops,Mei Lin,C-003,2.3,5.0,False
+T-10137,2024-05-14,2024-05-14,Software,Medium,Network Ops,Amara Okafor,C-011,7.9,4.0,False
+T-10138,2024-05-14,2024-05-14,Software,Low,Deskside,Priya Sharma,C-028,2.1,2.0,False
+T-10139,2024-05-14,2024-05-15,Security,Medium,Network Ops,Amara Okafor,C-004,8.9,5.0,False
+T-10140,2024-05-17,2024-05-17,Software,Low,Network Ops,Mei Lin,C-010,4.2,4.0,True
+T-10141,2024-05-17,2024-05-17,Network,Medium,Network Ops,Amara Okafor,C-034,2.4,3.0,False
+T-10142,2024-05-18,2024-05-18,Accounts,Critical,Deskside,Sofia Reyes,C-024,3.3,,True
+T-10143,2024-05-18,2024-05-18,Accounts,Medium,Network Ops,Naomi Redhouse,C-030,4.3,4.0,False
+T-10144,2024-05-19,2024-05-19,Network,Low,Deskside,Diego Ramos,C-004,1.7,5.0,False
+T-10145,2024-05-20,2024-05-20,Software,Medium,Network Ops,Amara Okafor,C-011,2.2,4.0,False
+T-10146,2024-05-21,2024-05-21,Hardware,Low,Network Ops,Mei Lin,C-038,4.2,4.0,False
+T-10147,2024-05-23,2024-05-24,Network,Medium,Network Ops,Amara Okafor,C-026,8.6,2.0,False
+T-10148,2024-05-23,2024-05-24,Accounts,Medium,Deskside,Ethan Cole,C-024,9.5,5.0,False
+T-10149,2024-05-24,2024-05-24,Hardware,Medium,Deskside,Ethan Cole,C-018,6.1,3.0,True
+T-10150,2024-05-24,2024-05-24,Network,Medium,Network Ops,Naomi Redhouse,C-021,1.7,3.0,True
+T-10151,2024-05-24,2024-05-24,Hardware,High,Deskside,Sofia Reyes,C-005,3.2,1.0,False
+T-10152,2024-05-25,2024-05-25,Hardware,Critical,Deskside,Sofia Reyes,C-020,0.6,4.0,True
+T-10153,2024-05-26,2024-05-27,Hardware,Medium,Deskside,Ethan Cole,C-039,13.9,4.0,True
+T-10154,2024-06-03,2024-06-03,Software,Critical,Deskside,Ethan Cole,C-038,2.7,4.0,False
+T-10155,2024-06-03,2024-06-03,Hardware,Medium,Network Ops,Amara Okafor,C-035,0.7,4.0,False
+T-10156,2024-06-03,2024-06-03,Software,Medium,Deskside,Priya Sharma,C-028,4.6,1.0,True
+T-10157,2024-06-03,2024-06-03,Accounts,Medium,Deskside,Ethan Cole,C-001,2.7,4.0,False
+T-10158,2024-06-07,2024-06-07,Accounts,Medium,Network Ops,Amara Okafor,C-005,4.0,1.0,True
+T-10159,2024-06-07,2024-06-07,Hardware,High,Deskside,Diego Ramos,C-007,1.6,,False
+T-10160,2024-06-09,2024-06-09,Network,Medium,Deskside,Malik Johnson,C-030,0.3,5.0,False
+T-10161,2024-06-10,2024-06-10,Software,Medium,Deskside,Priya Sharma,C-024,3.9,4.0,False
+T-10162,2024-06-10,2024-06-12,Hardware,High,Deskside,Diego Ramos,C-038,17.8,4.0,False
+T-10163,2024-06-10,2024-06-11,Hardware,Medium,Deskside,Ethan Cole,C-024,12.8,3.0,True
+T-10164,2024-06-11,2024-06-11,Network,Low,Network Ops,Naomi Redhouse,C-027,2.2,4.0,False
+T-10165,2024-06-12,2024-06-13,Software,Medium,Network Ops,Naomi Redhouse,C-030,13.2,3.0,False
+T-10166,2024-06-12,2024-06-12,Hardware,High,Deskside,Priya Sharma,C-034,1.1,4.0,False
+T-10167,2024-06-12,2024-06-12,Hardware,Medium,Network Ops,Mei Lin,C-005,1.5,4.0,False
+T-10168,2024-06-14,2024-06-14,Network,Medium,Deskside,Ethan Cole,C-017,4.0,5.0,False
+T-10169,2024-06-15,2024-06-15,Hardware,High,Deskside,Priya Sharma,C-001,2.0,5.0,False
+T-10170,2024-06-15,2024-06-15,Network,Medium,Deskside,Sofia Reyes,C-029,4.7,5.0,False
+T-10171,2024-06-16,2024-06-16,Accounts,High,Deskside,Priya Sharma,C-032,1.6,4.0,False
+T-10172,2024-06-16,2024-06-16,Hardware,Low,Network Ops,Amara Okafor,C-004,0.8,3.0,False
+T-10173,2024-06-16,2024-06-16,Hardware,Medium,Network Ops,Amara Okafor,C-014,1.7,,True
+T-10174,2024-06-17,2024-06-18,Software,Medium,Deskside,Malik Johnson,C-005,15.2,1.0,False
+T-10175,2024-06-18,2024-06-19,Hardware,Medium,Deskside,Ethan Cole,C-019,15.7,5.0,False
+T-10176,2024-06-19,2024-06-19,Accounts,Medium,Deskside,Sofia Reyes,C-031,2.1,,True
+T-10177,2024-06-19,2024-06-19,Software,Medium,Deskside,Sofia Reyes,C-039,3.8,4.0,False
+T-10178,2024-06-19,2024-06-19,Accounts,Medium,Deskside,Ethan Cole,C-023,0.8,4.0,False
+T-10179,2024-06-19,2024-06-19,Software,Low,Deskside,Sofia Reyes,C-029,0.6,4.0,False
+T-10180,2024-06-19,2024-06-19,Hardware,High,Deskside,Priya Sharma,C-038,5.6,4.0,False
+T-10181,2024-06-20,2024-06-20,Hardware,Low,Network Ops,Amara Okafor,C-002,1.6,4.0,False
+T-10182,2024-06-20,2024-06-21,Hardware,High,Network Ops,Amara Okafor,C-033,9.4,5.0,False
+T-10183,2024-06-21,2024-06-21,Security,Critical,Deskside,Malik Johnson,C-011,2.0,2.0,False
+T-10184,2024-06-21,2024-06-21,Software,High,Deskside,Ethan Cole,C-017,5.0,4.0,False
+T-10185,2024-06-21,2024-06-21,Network,Medium,Deskside,Ethan Cole,C-024,4.8,5.0,False
+T-10186,2024-06-22,2024-06-22,Network,Medium,Deskside,Malik Johnson,C-014,3.4,4.0,False
+T-10187,2024-06-23,2024-06-23,Network,Critical,Deskside,Malik Johnson,C-038,2.3,3.0,False
+T-10188,2024-06-23,2024-06-23,Network,Medium,Network Ops,Amara Okafor,C-026,4.7,1.0,False
+T-10189,2024-06-24,2024-06-24,Software,High,Network Ops,Naomi Redhouse,C-034,1.4,4.0,False
+T-10190,2024-06-27,2024-06-27,Security,Medium,Deskside,Priya Sharma,C-004,1.2,5.0,False
+T-10191,2024-06-27,2024-06-27,Accounts,High,Deskside,Malik Johnson,C-004,1.1,5.0,False
+T-10192,2024-06-28,2024-06-28,Software,Low,Deskside,Priya Sharma,C-001,1.7,2.0,False
+T-10193,2024-06-28,2024-06-28,Security,Low,Deskside,Priya Sharma,C-032,7.0,3.0,False
+T-10194,2024-07-01,2024-07-01,Security,Critical,Network Ops,Amara Okafor,C-003,2.8,5.0,False
+T-10195,2024-07-04,2024-07-04,Accounts,Medium,Deskside,Priya Sharma,C-013,3.0,5.0,False
+T-10196,2024-07-05,2024-07-05,Network,Medium,Deskside,Sofia Reyes,C-012,2.6,5.0,False
+T-10197,2024-07-06,2024-07-06,Hardware,Critical,Deskside,Malik Johnson,C-018,1.2,4.0,False
+T-10198,2024-07-06,2024-07-07,Network,Low,Deskside,Ethan Cole,C-024,12.4,5.0,False
+T-10199,2024-07-09,2024-07-09,Software,Low,Deskside,Diego Ramos,C-034,2.8,5.0,False
+T-10200,2024-07-11,2024-07-11,Software,Medium,Network Ops,Naomi Redhouse,C-006,1.6,4.0,False
+T-10201,2024-07-13,2024-07-13,Network,High,Network Ops,Mei Lin,C-022,2.4,4.0,False
+T-10202,2024-07-14,2024-07-14,Software,High,Deskside,Sofia Reyes,C-035,7.0,5.0,True
+T-10203,2024-07-15,2024-07-15,Hardware,Medium,Network Ops,Mei Lin,C-017,1.4,,True
+T-10204,2024-07-15,2024-07-15,Network,Low,Deskside,Priya Sharma,C-003,0.8,,True
+T-10205,2024-07-16,2024-07-16,Network,High,Network Ops,Naomi Redhouse,C-024,1.2,4.0,False
+T-10206,2024-07-16,2024-07-16,Hardware,High,Network Ops,Amara Okafor,C-032,1.6,4.0,False
+T-10207,2024-07-16,2024-07-16,Software,Low,Deskside,Sofia Reyes,C-007,3.9,5.0,True
+T-10208,2024-07-17,2024-07-18,Software,Medium,Network Ops,Amara Okafor,C-034,10.1,,True
+T-10209,2024-07-18,2024-07-18,Accounts,Low,Deskside,Ethan Cole,C-010,3.2,5.0,False
+T-10210,2024-07-19,2024-07-19,Security,Critical,Deskside,Priya Sharma,C-025,3.2,4.0,False
+T-10211,2024-07-20,2024-07-20,Hardware,Medium,Deskside,Sofia Reyes,C-039,3.1,3.0,False
+T-10212,2024-07-21,2024-07-21,Hardware,Low,Network Ops,Amara Okafor,C-017,1.0,3.0,False
+T-10213,2024-07-22,2024-07-22,Network,Critical,Network Ops,Naomi Redhouse,C-002,4.0,4.0,False
+T-10214,2024-07-22,2024-07-22,Hardware,High,Deskside,Ethan Cole,C-006,4.8,3.0,False
+T-10215,2024-07-26,2024-07-26,Network,Low,Deskside,Ethan Cole,C-029,1.1,2.0,False
+T-10216,2024-07-27,2024-07-27,Accounts,Medium,Network Ops,Mei Lin,C-030,1.4,5.0,True
+T-10217,2024-07-28,2024-07-28,Software,Critical,Network Ops,Naomi Redhouse,C-029,2.4,1.0,False
+T-10218,2024-07-29,2024-07-29,Software,High,Network Ops,Naomi Redhouse,C-009,7.7,,False
+T-10219,2024-07-30,2024-07-30,Hardware,Critical,Network Ops,Mei Lin,C-035,3.4,1.0,True
+T-10220,2024-07-30,2024-07-30,Security,Medium,Deskside,Ethan Cole,C-023,2.5,,False
+T-10221,2024-07-30,2024-07-30,Software,Medium,Deskside,Malik Johnson,C-015,0.4,3.0,False
+T-10222,2024-07-31,2024-07-31,Network,High,Network Ops,Mei Lin,C-036,2.9,4.0,True
+T-10223,2024-07-31,2024-07-31,Network,Medium,Network Ops,Amara Okafor,C-021,4.0,3.0,False
+T-10224,2024-08-04,2024-08-04,Hardware,Low,Deskside,Malik Johnson,C-001,3.1,5.0,False
+T-10225,2024-08-05,2024-08-05,Security,Medium,Deskside,Diego Ramos,C-013,3.3,5.0,True
+T-10226,2024-08-05,2024-08-05,Software,Medium,Deskside,Ethan Cole,C-025,1.1,,True
+T-10227,2024-08-06,2024-08-06,Accounts,Medium,Network Ops,Naomi Redhouse,C-024,4.5,4.0,False
+T-10228,2024-08-07,2024-08-07,Software,Medium,Network Ops,Amara Okafor,C-002,5.0,4.0,True
+T-10229,2024-08-08,2024-08-08,Software,Low,Deskside,Priya Sharma,C-024,2.5,3.0,False
+T-10230,2024-08-08,2024-08-08,Hardware,High,Deskside,Ethan Cole,C-013,0.6,4.0,False
+T-10231,2024-08-10,2024-08-10,Hardware,High,Deskside,Diego Ramos,C-019,3.0,2.0,False
+T-10232,2024-08-10,2024-08-10,Hardware,Medium,Deskside,Ethan Cole,C-008,2.1,4.0,False
+T-10233,2024-08-10,2024-08-10,Accounts,Medium,Deskside,Sofia Reyes,C-002,0.9,,True
+T-10234,2024-08-11,2024-08-11,Accounts,Medium,Deskside,Priya Sharma,C-038,1.5,3.0,False
+T-10235,2024-08-12,2024-08-12,Accounts,Medium,Deskside,Diego Ramos,C-022,1.0,3.0,False
+T-10236,2024-08-14,2024-08-14,Software,Medium,Deskside,Malik Johnson,C-009,5.9,4.0,True
+T-10237,2024-08-14,2024-08-14,Security,Critical,Deskside,Malik Johnson,C-014,0.8,,True
+T-10238,2024-08-14,2024-08-17,Hardware,Medium,Network Ops,Naomi Redhouse,C-024,29.6,5.0,True
+T-10239,2024-08-14,2024-08-14,Software,Low,Network Ops,Naomi Redhouse,C-027,0.4,3.0,False
+T-10240,2024-08-15,2024-08-15,Software,High,Deskside,Ethan Cole,C-034,2.3,3.0,False
+T-10241,2024-08-15,2024-08-15,Hardware,Medium,Deskside,Diego Ramos,C-001,0.6,5.0,True
+T-10242,2024-08-16,2024-08-16,Network,Critical,Network Ops,Mei Lin,C-006,5.1,4.0,False
+T-10243,2024-08-16,2024-08-16,Software,Medium,Deskside,Priya Sharma,C-020,3.2,3.0,False
+T-10244,2024-08-16,2024-08-16,Network,Medium,Deskside,Diego Ramos,C-039,7.2,5.0,True
+T-10245,2024-08-17,2024-08-17,Hardware,High,Deskside,Diego Ramos,C-034,2.7,1.0,False
+T-10246,2024-08-18,2024-08-19,Software,Medium,Network Ops,Naomi Redhouse,C-037,11.4,,False
+T-10247,2024-08-19,2024-08-19,Accounts,High,Network Ops,Naomi Redhouse,C-014,0.8,,True
+T-10248,2024-08-19,2024-08-19,Network,High,Deskside,Priya Sharma,C-005,1.2,1.0,False
+T-10249,2024-08-19,2024-08-19,Software,Low,Network Ops,Amara Okafor,C-014,7.0,1.0,False
+T-10250,2024-08-20,2024-08-20,Software,Medium,Network Ops,Naomi Redhouse,C-040,3.2,3.0,False
+T-10251,2024-08-20,2024-08-22,Hardware,High,Deskside,Diego Ramos,C-027,23.9,3.0,False
+T-10252,2024-08-20,2024-08-20,Security,Low,Deskside,Priya Sharma,C-030,5.5,5.0,False
+T-10253,2024-08-21,2024-08-23,Network,Low,Network Ops,Mei Lin,C-017,16.2,4.0,False
+T-10254,2024-08-21,2024-08-21,Hardware,Critical,Network Ops,Naomi Redhouse,C-010,1.0,5.0,False
+T-10255,2024-08-23,2024-08-24,Software,High,Deskside,Sofia Reyes,C-034,9.8,3.0,False
+T-10256,2024-08-25,2024-08-25,Network,Low,Deskside,Sofia Reyes,C-020,4.1,5.0,False
+T-10257,2024-08-25,2024-08-25,Accounts,High,Deskside,Malik Johnson,C-040,2.7,3.0,False
+T-10258,2024-08-26,2024-08-26,Accounts,Medium,Deskside,Sofia Reyes,C-032,5.1,1.0,False
+T-10259,2024-08-26,2024-08-27,Accounts,Low,Network Ops,Amara Okafor,C-027,12.0,4.0,False
+T-10260,2024-08-27,2024-08-27,Accounts,Low,Network Ops,Amara Okafor,C-032,0.8,,True
+T-10261,2024-08-29,2024-08-29,Security,Low,Deskside,Diego Ramos,C-014,3.6,2.0,False
+T-10262,2024-08-30,2024-08-30,Hardware,Medium,Network Ops,Mei Lin,C-007,1.0,5.0,False
+T-10263,2024-09-04,2024-09-04,Hardware,Medium,Deskside,Diego Ramos,C-005,5.1,,False
+T-10264,2024-09-05,2024-09-05,Network,High,Network Ops,Mei Lin,C-030,2.0,1.0,True
+T-10265,2024-09-05,2024-09-06,Security,High,Deskside,Ethan Cole,C-029,11.7,5.0,False
+T-10266,2024-09-06,2024-09-06,Software,Medium,Deskside,Priya Sharma,C-004,3.3,5.0,False
+T-10267,2024-09-07,2024-09-07,Software,Low,Deskside,Sofia Reyes,C-037,2.7,4.0,False
+T-10268,2024-09-08,2024-09-08,Hardware,Medium,Network Ops,Naomi Redhouse,C-026,3.5,5.0,False
+T-10269,2024-09-10,2024-09-10,Software,Medium,Deskside,Malik Johnson,C-017,0.8,3.0,True
+T-10270,2024-09-10,2024-09-10,Hardware,Medium,Deskside,Priya Sharma,C-015,7.9,3.0,False
+T-10271,2024-09-10,2024-09-13,Network,High,Network Ops,Amara Okafor,C-020,30.2,,False
+T-10272,2024-09-11,2024-09-11,Hardware,High,Network Ops,Mei Lin,C-033,1.5,5.0,False
+T-10273,2024-09-12,2024-09-12,Accounts,Medium,Deskside,Priya Sharma,C-020,2.7,4.0,True
+T-10274,2024-09-12,2024-09-12,Network,Medium,Deskside,Ethan Cole,C-018,0.9,5.0,False
+T-10275,2024-09-14,2024-09-14,Security,Medium,Network Ops,Naomi Redhouse,C-009,5.0,5.0,False
+T-10276,2024-09-14,2024-09-14,Network,Low,Deskside,Ethan Cole,C-013,3.1,,True
+T-10277,2024-09-15,2024-09-15,Software,Medium,Network Ops,Mei Lin,C-029,3.1,1.0,False
+T-10278,2024-09-16,2024-09-16,Hardware,Low,Deskside,Ethan Cole,C-006,2.6,4.0,False
+T-10279,2024-09-16,2024-09-17,Security,Low,Network Ops,Amara Okafor,C-027,10.8,5.0,False
+T-10280,2024-09-19,2024-09-19,Network,Medium,Deskside,Sofia Reyes,C-040,0.4,3.0,False
+T-10281,2024-09-20,2024-09-21,Hardware,High,Deskside,Sofia Reyes,C-018,10.7,5.0,True
+T-10282,2024-09-20,2024-09-20,Hardware,Medium,Deskside,Diego Ramos,C-028,7.9,2.0,False
+T-10283,2024-09-20,2024-09-20,Hardware,High,Deskside,Malik Johnson,C-025,0.9,1.0,False
+T-10284,2024-09-21,2024-09-22,Hardware,Critical,Deskside,Priya Sharma,C-028,8.5,5.0,False
+T-10285,2024-09-22,2024-09-23,Software,Medium,Deskside,Priya Sharma,C-007,11.7,5.0,False
+T-10286,2024-09-23,2024-09-23,Software,Low,Network Ops,Amara Okafor,C-021,6.1,,True
+T-10287,2024-09-24,2024-09-24,Security,High,Network Ops,Naomi Redhouse,C-017,2.6,5.0,False
+T-10288,2024-09-27,2024-09-27,Network,High,Network Ops,Naomi Redhouse,C-040,3.4,4.0,False
+T-10289,2024-09-29,2024-09-29,Hardware,Low,Deskside,Priya Sharma,C-010,3.4,4.0,False
+T-10290,2024-10-01,2024-10-02,Software,Low,Deskside,Sofia Reyes,C-002,11.0,,False
+T-10291,2024-10-03,2024-10-03,Software,Low,Deskside,Ethan Cole,C-011,1.9,2.0,False
+T-10292,2024-10-04,2024-10-04,Software,Medium,Deskside,Diego Ramos,C-007,1.3,4.0,False
+T-10293,2024-10-04,2024-10-04,Software,Low,Deskside,Priya Sharma,C-006,4.0,5.0,False
+T-10294,2024-10-08,2024-10-09,Hardware,High,Network Ops,Mei Lin,C-028,10.9,,True
+T-10295,2024-10-08,2024-10-09,Security,Low,Network Ops,Mei Lin,C-022,9.7,5.0,False
+T-10296,2024-10-10,2024-10-10,Network,High,Deskside,Diego Ramos,C-029,4.0,3.0,False
+T-10297,2024-10-10,2024-10-10,Network,Low,Network Ops,Naomi Redhouse,C-029,2.8,,False
+T-10298,2024-10-14,2024-10-14,Hardware,Low,Deskside,Malik Johnson,C-032,5.9,2.0,True
+T-10299,2024-10-16,2024-10-16,Hardware,High,Deskside,Sofia Reyes,C-030,3.5,5.0,True
+T-10300,2024-10-16,2024-10-16,Network,High,Network Ops,Amara Okafor,C-038,3.4,3.0,False
+T-10301,2024-10-17,2024-10-17,Network,Low,Deskside,Sofia Reyes,C-040,0.6,5.0,True
+T-10302,2024-10-19,2024-10-19,Accounts,High,Deskside,Malik Johnson,C-002,4.0,5.0,False
+T-10303,2024-10-20,2024-10-20,Hardware,High,Deskside,Malik Johnson,C-039,4.0,5.0,True
+T-10304,2024-10-20,2024-10-20,Network,Critical,Network Ops,Naomi Redhouse,C-025,5.3,1.0,False
+T-10305,2024-10-20,2024-10-20,Hardware,Medium,Network Ops,Amara Okafor,C-028,1.4,4.0,False
+T-10306,2024-10-21,2024-10-21,Software,Medium,Deskside,Sofia Reyes,C-033,6.3,,True
+T-10307,2024-10-21,2024-10-22,Software,High,Deskside,Diego Ramos,C-010,8.2,3.0,False
+T-10308,2024-10-21,2024-10-21,Network,Low,Network Ops,Amara Okafor,C-025,3.6,3.0,False
+T-10309,2024-10-22,2024-10-22,Hardware,High,Network Ops,Amara Okafor,C-034,1.2,1.0,False
+T-10310,2024-10-23,2024-10-24,Software,Critical,Deskside,Priya Sharma,C-034,12.5,4.0,False
+T-10311,2024-10-23,2024-10-23,Software,High,Network Ops,Naomi Redhouse,C-016,1.2,5.0,False
+T-10312,2024-10-24,2024-10-24,Software,Low,Deskside,Sofia Reyes,C-010,0.7,,False
+T-10313,2024-10-25,2024-10-25,Hardware,Medium,Deskside,Ethan Cole,C-006,4.5,5.0,False
+T-10314,2024-10-28,2024-10-28,Hardware,Critical,Deskside,Ethan Cole,C-003,4.7,3.0,False
+T-10315,2024-10-28,2024-10-28,Software,Critical,Deskside,Sofia Reyes,C-025,3.2,5.0,False
+T-10316,2024-10-29,2024-10-29,Security,Low,Deskside,Ethan Cole,C-023,4.8,4.0,False
+T-10317,2024-10-29,2024-10-29,Accounts,Medium,Deskside,Ethan Cole,C-026,1.6,2.0,False
+T-10318,2024-10-30,2024-10-30,Accounts,Medium,Network Ops,Naomi Redhouse,C-021,7.5,4.0,True
+T-10319,2024-10-30,2024-10-30,Hardware,Low,Deskside,Diego Ramos,C-038,2.5,5.0,False
+T-10320,2024-10-30,2024-10-30,Hardware,Medium,Deskside,Priya Sharma,C-006,2.7,4.0,True
+T-10321,2024-11-01,2024-11-01,Hardware,High,Deskside,Priya Sharma,C-017,2.8,4.0,False
+T-10322,2024-11-01,2024-11-04,Security,Medium,Network Ops,Amara Okafor,C-009,24.1,,True
+T-10323,2024-11-01,2024-11-01,Accounts,High,Deskside,Priya Sharma,C-033,1.3,,True
+T-10324,2024-11-03,2024-11-03,Accounts,High,Network Ops,Mei Lin,C-021,6.6,4.0,False
+T-10325,2024-11-04,2024-11-04,Network,High,Network Ops,Mei Lin,C-017,1.1,4.0,False
+T-10326,2024-11-06,2024-11-06,Security,Low,Deskside,Diego Ramos,C-036,5.5,,True
+T-10327,2024-11-09,2024-11-09,Accounts,High,Network Ops,Amara Okafor,C-031,7.0,5.0,False
+T-10328,2024-11-09,2024-11-10,Hardware,High,Network Ops,Naomi Redhouse,C-036,8.1,1.0,False
+T-10329,2024-11-09,2024-11-09,Hardware,Low,Deskside,Priya Sharma,C-024,0.9,2.0,False
+T-10330,2024-11-09,2024-11-09,Hardware,Low,Network Ops,Naomi Redhouse,C-040,4.0,3.0,True
+T-10331,2024-11-11,2024-11-11,Accounts,Low,Deskside,Diego Ramos,C-016,2.6,3.0,False
+T-10332,2024-11-12,2024-11-12,Security,Medium,Deskside,Malik Johnson,C-019,2.7,,True
+T-10333,2024-11-12,2024-11-12,Network,Medium,Network Ops,Amara Okafor,C-002,0.9,2.0,True
+T-10334,2024-11-12,2024-11-12,Accounts,Critical,Deskside,Malik Johnson,C-001,1.7,4.0,False
+T-10335,2024-11-19,2024-11-19,Hardware,High,Deskside,Malik Johnson,C-007,7.0,4.0,False
+T-10336,2024-11-21,2024-11-21,Hardware,Medium,Deskside,Priya Sharma,C-026,6.1,2.0,False
+T-10337,2024-11-23,2024-11-23,Hardware,Low,Deskside,Diego Ramos,C-023,2.5,,True
+T-10338,2024-11-23,2024-11-23,Network,Medium,Deskside,Ethan Cole,C-016,2.7,3.0,True
+T-10339,2024-11-24,2024-11-24,Hardware,Critical,Deskside,Malik Johnson,C-002,2.6,5.0,False
+T-10340,2024-11-24,2024-11-24,Network,Low,Deskside,Sofia Reyes,C-002,4.5,2.0,False
+T-10341,2024-11-25,2024-11-25,Accounts,High,Network Ops,Naomi Redhouse,C-012,4.8,3.0,False
+T-10342,2024-11-25,2024-11-25,Network,Low,Network Ops,Naomi Redhouse,C-009,3.1,5.0,False
+T-10343,2024-11-27,2024-11-27,Network,Medium,Network Ops,Amara Okafor,C-021,2.5,,True
+T-10344,2024-11-27,2024-11-27,Software,Low,Deskside,Priya Sharma,C-002,1.6,4.0,True
+T-10345,2024-11-27,2024-11-27,Software,Low,Deskside,Sofia Reyes,C-032,1.5,4.0,True
+T-10346,2024-11-29,2024-11-30,Security,Medium,Deskside,Diego Ramos,C-024,14.6,5.0,False
+T-10347,2024-12-01,2024-12-01,Hardware,High,Deskside,Priya Sharma,C-017,7.3,4.0,False
+T-10348,2024-12-02,2024-12-02,Security,Low,Deskside,Ethan Cole,C-021,2.1,4.0,False
+T-10349,2024-12-04,2024-12-04,Software,Low,Deskside,Sofia Reyes,C-027,5.1,1.0,True
+T-10350,2024-12-05,2024-12-05,Security,Medium,Network Ops,Amara Okafor,C-010,1.0,,True
+T-10351,2024-12-06,2024-12-06,Security,Medium,Network Ops,Mei Lin,C-018,1.6,3.0,False
+T-10352,2024-12-09,2024-12-09,Software,Medium,Deskside,Malik Johnson,C-004,3.3,5.0,False
+T-10353,2024-12-11,2024-12-11,Hardware,Medium,Deskside,Diego Ramos,C-036,5.2,,False
+T-10354,2024-12-11,2024-12-11,Hardware,Low,Network Ops,Amara Okafor,C-028,1.4,5.0,False
+T-10355,2024-12-11,2024-12-11,Network,Critical,Deskside,Malik Johnson,C-020,6.1,3.0,False
+T-10356,2024-12-12,2024-12-12,Software,Medium,Network Ops,Amara Okafor,C-018,0.6,4.0,False
+T-10357,2024-12-13,2024-12-14,Software,Medium,Deskside,Diego Ramos,C-013,9.7,2.0,False
+T-10358,2024-12-14,2024-12-14,Accounts,Critical,Network Ops,Mei Lin,C-034,2.2,5.0,False
+T-10359,2024-12-15,2024-12-15,Hardware,High,Network Ops,Naomi Redhouse,C-028,5.1,3.0,False
+T-10360,2024-12-18,2024-12-20,Network,Medium,Deskside,Ethan Cole,C-020,19.9,4.0,False
+T-10361,2024-12-19,2024-12-19,Software,Medium,Deskside,Priya Sharma,C-027,0.5,5.0,True
+T-10362,2024-12-19,2024-12-19,Software,Low,Deskside,Ethan Cole,C-019,1.4,4.0,False
+T-10363,2024-12-20,2024-12-20,Hardware,High,Network Ops,Mei Lin,C-002,4.7,,True
+T-10364,2024-12-20,2024-12-20,Software,Medium,Deskside,Diego Ramos,C-017,5.1,,True
+T-10365,2024-12-21,2024-12-21,Security,Medium,Network Ops,Mei Lin,C-031,3.7,,True
+T-10366,2024-12-22,2024-12-22,Security,Critical,Network Ops,Naomi Redhouse,C-006,6.0,4.0,False
+T-10367,2024-12-22,2024-12-22,Software,High,Deskside,Ethan Cole,C-031,4.5,3.0,False
+T-10368,2024-12-25,2024-12-26,Hardware,Low,Network Ops,Mei Lin,C-007,15.0,3.0,False
+T-10369,2024-12-25,2024-12-26,Hardware,Medium,Deskside,Ethan Cole,C-033,9.5,5.0,False
+T-10370,2024-12-27,2024-12-28,Network,High,Network Ops,Amara Okafor,C-028,13.6,1.0,False
+T-10371,2024-12-27,2024-12-27,Software,High,Network Ops,Amara Okafor,C-011,4.8,5.0,False
+T-10372,2024-12-29,2024-12-29,Hardware,High,Network Ops,Amara Okafor,C-030,1.8,4.0,False
+T-10373,2025-01-03,2025-01-03,Security,Medium,Deskside,Ethan Cole,C-004,1.6,4.0,False
+T-10374,2025-01-04,2025-01-04,Hardware,Low,Network Ops,Mei Lin,C-009,4.0,,True
+T-10375,2025-01-04,2025-01-04,Software,Low,Deskside,Priya Sharma,C-029,1.5,3.0,True
+T-10376,2025-01-04,2025-01-04,Software,Medium,Deskside,Malik Johnson,C-032,4.0,3.0,False
+T-10377,2025-01-05,2025-01-05,Hardware,High,Network Ops,Amara Okafor,C-037,1.1,4.0,False
+T-10378,2025-01-06,2025-01-08,Software,Medium,Deskside,Malik Johnson,C-014,16.6,,False
+T-10379,2025-01-07,2025-01-08,Network,Low,Deskside,Ethan Cole,C-032,14.8,2.0,True
+T-10380,2025-01-07,2025-01-07,Accounts,Medium,Deskside,Sofia Reyes,C-001,3.6,4.0,False
+T-10381,2025-01-07,2025-01-07,Software,Low,Deskside,Diego Ramos,C-028,1.1,4.0,False
+T-10382,2025-01-08,2025-01-08,Accounts,Critical,Deskside,Sofia Reyes,C-010,3.2,4.0,False
+T-10383,2025-01-08,2025-01-09,Software,Medium,Deskside,Malik Johnson,C-038,11.9,4.0,False
+T-10384,2025-01-09,2025-01-09,Hardware,Medium,Deskside,Ethan Cole,C-006,1.8,3.0,False
+T-10385,2025-01-10,2025-01-10,Hardware,Medium,Deskside,Priya Sharma,C-007,2.6,,True
+T-10386,2025-01-11,2025-01-11,Accounts,Medium,Deskside,Priya Sharma,C-015,4.5,4.0,True
+T-10387,2025-01-13,2025-01-13,Hardware,High,Deskside,Ethan Cole,C-031,1.0,4.0,False
+T-10388,2025-01-15,2025-01-15,Network,Medium,Network Ops,Naomi Redhouse,C-011,3.4,4.0,False
+T-10389,2025-01-16,2025-01-16,Software,High,Deskside,Diego Ramos,C-017,1.1,5.0,False
+T-10390,2025-01-18,2025-01-18,Hardware,Low,Deskside,Malik Johnson,C-015,4.4,,False
+T-10391,2025-01-18,2025-01-18,Security,Medium,Network Ops,Naomi Redhouse,C-011,2.6,,True
+T-10392,2025-01-19,2025-01-19,Software,Medium,Network Ops,Mei Lin,C-007,0.5,1.0,True
+T-10393,2025-01-21,2025-01-21,Software,Critical,Deskside,Ethan Cole,C-020,2.3,3.0,False
+T-10394,2025-01-23,2025-01-23,Network,Medium,Deskside,Sofia Reyes,C-026,1.7,1.0,False
+T-10395,2025-01-23,2025-01-23,Accounts,High,Network Ops,Mei Lin,C-005,0.4,5.0,False
+T-10396,2025-01-23,2025-01-23,Software,Medium,Deskside,Sofia Reyes,C-007,0.9,2.0,True
+T-10397,2025-01-27,2025-01-27,Network,Critical,Deskside,Malik Johnson,C-002,1.0,4.0,False
+T-10398,2025-01-30,2025-01-30,Software,Medium,Deskside,Priya Sharma,C-018,2.0,1.0,False
+T-10399,2025-01-30,2025-01-30,Hardware,High,Deskside,Diego Ramos,C-034,1.2,4.0,False
+T-10400,2025-01-30,2025-01-30,Network,High,Network Ops,Amara Okafor,C-033,1.2,4.0,False
+T-10401,2025-01-30,2025-01-30,Hardware,High,Deskside,Diego Ramos,C-028,2.6,,True
+T-10402,2025-01-31,2025-01-31,Accounts,Critical,Network Ops,Mei Lin,C-039,5.6,4.0,True
+T-10403,2025-01-31,2025-01-31,Hardware,Low,Deskside,Malik Johnson,C-020,7.8,4.0,True
+T-10404,2025-02-01,2025-02-01,Software,Low,Deskside,Diego Ramos,C-034,1.6,5.0,False
+T-10405,2025-02-04,2025-02-04,Hardware,Low,Deskside,Diego Ramos,C-003,1.8,3.0,False
+T-10406,2025-02-06,2025-02-06,Hardware,Medium,Network Ops,Amara Okafor,C-028,2.1,3.0,False
+T-10407,2025-02-08,2025-02-08,Hardware,High,Deskside,Sofia Reyes,C-023,3.2,5.0,True
+T-10408,2025-02-09,2025-02-09,Hardware,High,Deskside,Ethan Cole,C-032,1.8,4.0,True
+T-10409,2025-02-09,2025-02-09,Software,Medium,Deskside,Sofia Reyes,C-035,1.1,4.0,False
+T-10410,2025-02-11,2025-02-11,Hardware,Medium,Network Ops,Mei Lin,C-013,1.2,4.0,True
+T-10411,2025-02-15,2025-02-15,Software,Medium,Network Ops,Mei Lin,C-016,2.1,5.0,False
+T-10412,2025-02-15,2025-02-15,Hardware,Low,Deskside,Malik Johnson,C-013,2.2,3.0,False
+T-10413,2025-02-16,2025-02-16,Hardware,Medium,Network Ops,Naomi Redhouse,C-017,1.1,2.0,False
+T-10414,2025-02-16,2025-02-16,Hardware,Low,Network Ops,Naomi Redhouse,C-012,0.6,5.0,False
+T-10415,2025-02-16,2025-02-16,Software,Medium,Network Ops,Mei Lin,C-027,6.2,5.0,False
+T-10416,2025-02-17,2025-02-17,Security,Critical,Network Ops,Amara Okafor,C-016,1.6,5.0,False
+T-10417,2025-02-18,2025-02-18,Security,Critical,Deskside,Priya Sharma,C-039,2.9,,True
+T-10418,2025-02-18,2025-02-18,Software,Medium,Network Ops,Amara Okafor,C-015,2.1,,False
+T-10419,2025-02-19,2025-02-19,Network,Low,Network Ops,Mei Lin,C-002,7.9,4.0,False
+T-10420,2025-02-19,2025-02-19,Security,Medium,Deskside,Diego Ramos,C-035,4.8,3.0,False
+T-10421,2025-02-20,2025-02-21,Hardware,High,Deskside,Sofia Reyes,C-029,10.9,5.0,False
+T-10422,2025-02-20,2025-02-20,Hardware,Low,Deskside,Malik Johnson,C-023,6.6,5.0,False
+T-10423,2025-02-21,2025-02-24,Hardware,Low,Deskside,Sofia Reyes,C-022,25.0,3.0,False
+T-10424,2025-02-21,2025-02-21,Hardware,High,Deskside,Sofia Reyes,C-012,2.1,1.0,False
+T-10425,2025-02-21,2025-02-21,Software,Low,Network Ops,Mei Lin,C-002,1.4,4.0,True
+T-10426,2025-02-22,2025-02-22,Hardware,Medium,Deskside,Priya Sharma,C-014,3.4,,True
+T-10427,2025-02-22,2025-02-22,Network,Low,Deskside,Malik Johnson,C-025,5.6,4.0,False
+T-10428,2025-02-24,2025-02-24,Accounts,Low,Deskside,Malik Johnson,C-028,3.0,5.0,False
+T-10429,2025-02-25,2025-02-25,Software,Low,Deskside,Sofia Reyes,C-001,4.8,3.0,False
+T-10430,2025-02-26,2025-02-26,Accounts,Medium,Deskside,Priya Sharma,C-002,2.8,4.0,False
+T-10431,2025-03-01,2025-03-01,Hardware,High,Deskside,Malik Johnson,C-037,2.4,3.0,False
+T-10432,2025-03-05,2025-03-06,Accounts,Medium,Deskside,Ethan Cole,C-006,12.0,3.0,True
+T-10433,2025-03-05,2025-03-06,Software,Low,Deskside,Ethan Cole,C-028,8.2,3.0,True
+T-10434,2025-03-06,2025-03-06,Security,High,Network Ops,Naomi Redhouse,C-024,4.8,3.0,False
+T-10435,2025-03-06,2025-03-07,Hardware,High,Deskside,Sofia Reyes,C-033,15.2,,True
+T-10436,2025-03-07,2025-03-07,Accounts,Low,Deskside,Malik Johnson,C-013,1.4,4.0,False
+T-10437,2025-03-08,2025-03-08,Software,Critical,Deskside,Priya Sharma,C-011,4.2,5.0,False
+T-10438,2025-03-09,2025-03-09,Network,Low,Network Ops,Amara Okafor,C-037,1.1,5.0,False
+T-10439,2025-03-10,2025-03-10,Hardware,Low,Network Ops,Amara Okafor,C-037,1.1,5.0,True
+T-10440,2025-03-10,2025-03-11,Software,Medium,Deskside,Diego Ramos,C-005,14.8,,False
+T-10441,2025-03-14,2025-03-14,Accounts,High,Deskside,Ethan Cole,C-024,6.1,4.0,False
+T-10442,2025-03-14,2025-03-14,Network,Medium,Deskside,Priya Sharma,C-028,6.0,5.0,False
+T-10443,2025-03-14,2025-03-18,Accounts,Medium,Deskside,Malik Johnson,C-024,35.6,1.0,False
+T-10444,2025-03-18,2025-03-18,Hardware,High,Deskside,Priya Sharma,C-028,3.9,4.0,False
+T-10445,2025-03-18,2025-03-18,Accounts,Medium,Deskside,Ethan Cole,C-032,6.5,3.0,False
+T-10446,2025-03-18,2025-03-19,Software,High,Deskside,Priya Sharma,C-021,15.0,5.0,False
+T-10447,2025-03-19,2025-03-19,Network,High,Network Ops,Naomi Redhouse,C-020,2.6,5.0,False
+T-10448,2025-03-21,2025-03-22,Software,Medium,Deskside,Malik Johnson,C-004,10.9,3.0,True
+T-10449,2025-03-22,2025-03-22,Hardware,Medium,Deskside,Diego Ramos,C-014,0.5,4.0,True
+T-10450,2025-03-22,2025-03-22,Hardware,High,Deskside,Diego Ramos,C-014,0.4,4.0,True
+T-10451,2025-03-22,2025-03-22,Software,Low,Deskside,Malik Johnson,C-001,0.7,3.0,False
+T-10452,2025-03-23,2025-03-23,Network,Medium,Deskside,Priya Sharma,C-040,4.3,4.0,False
+T-10453,2025-03-23,2025-03-23,Security,Medium,Network Ops,Naomi Redhouse,C-024,1.0,4.0,False
+T-10454,2025-03-26,2025-03-26,Software,High,Network Ops,Mei Lin,C-007,4.0,2.0,False
+T-10455,2025-03-27,2025-03-27,Software,High,Deskside,Malik Johnson,C-022,1.0,5.0,True
+T-10456,2025-03-27,2025-03-27,Software,Low,Deskside,Ethan Cole,C-025,3.4,,True
+T-10457,2025-03-28,2025-03-28,Software,Critical,Network Ops,Amara Okafor,C-034,6.1,5.0,False
+T-10458,2025-03-28,2025-03-28,Network,Low,Deskside,Diego Ramos,C-015,5.4,,False
+T-10459,2025-03-28,2025-03-29,Accounts,Medium,Network Ops,Naomi Redhouse,C-029,9.1,4.0,False
+T-10460,2025-03-28,2025-03-28,Network,Low,Network Ops,Naomi Redhouse,C-016,2.2,5.0,False
+T-10461,2025-03-29,2025-03-29,Hardware,Critical,Deskside,Diego Ramos,C-033,1.2,,False
+T-10462,2025-03-29,2025-03-29,Accounts,Low,Network Ops,Naomi Redhouse,C-002,2.7,1.0,False
+T-10463,2025-04-01,2025-04-01,Network,Medium,Deskside,Ethan Cole,C-016,6.6,5.0,False
+T-10464,2025-04-01,2025-04-01,Accounts,Critical,Network Ops,Mei Lin,C-004,6.5,5.0,True
+T-10465,2025-04-02,2025-04-02,Network,High,Deskside,Diego Ramos,C-019,0.9,4.0,False
+T-10466,2025-04-07,2025-04-07,Network,High,Deskside,Priya Sharma,C-008,3.2,3.0,False
+T-10467,2025-04-08,2025-04-08,Accounts,Critical,Network Ops,Naomi Redhouse,C-037,3.0,4.0,False
+T-10468,2025-04-08,2025-04-08,Network,Low,Deskside,Diego Ramos,C-031,4.6,4.0,False
+T-10469,2025-04-08,2025-04-08,Network,High,Deskside,Ethan Cole,C-026,4.9,3.0,False
+T-10470,2025-04-08,2025-04-08,Hardware,Critical,Network Ops,Naomi Redhouse,C-012,1.8,5.0,False
+T-10471,2025-04-10,2025-04-10,Network,Low,Network Ops,Naomi Redhouse,C-001,4.6,4.0,False
+T-10472,2025-04-10,2025-04-10,Accounts,Low,Deskside,Diego Ramos,C-024,2.4,1.0,True
+T-10473,2025-04-11,2025-04-11,Accounts,Low,Deskside,Malik Johnson,C-019,7.6,3.0,True
+T-10474,2025-04-11,2025-04-11,Network,Low,Deskside,Sofia Reyes,C-009,0.9,4.0,False
+T-10475,2025-04-13,2025-04-13,Software,Low,Deskside,Ethan Cole,C-022,2.0,3.0,True
+T-10476,2025-04-15,2025-04-15,Software,High,Deskside,Sofia Reyes,C-015,4.3,4.0,False
+T-10477,2025-04-15,2025-04-15,Hardware,Low,Deskside,Ethan Cole,C-022,3.9,5.0,False
+T-10478,2025-04-16,2025-04-16,Software,High,Network Ops,Naomi Redhouse,C-018,2.3,3.0,False
+T-10479,2025-04-17,2025-04-17,Network,High,Deskside,Ethan Cole,C-035,3.7,4.0,True
+T-10480,2025-04-19,2025-04-19,Hardware,Medium,Network Ops,Naomi Redhouse,C-022,3.3,4.0,True
+T-10481,2025-04-19,2025-04-20,Accounts,Low,Network Ops,Naomi Redhouse,C-009,12.5,3.0,True
+T-10482,2025-04-20,2025-04-20,Network,Low,Deskside,Diego Ramos,C-023,1.5,2.0,False
+T-10483,2025-04-20,2025-04-20,Accounts,Medium,Network Ops,Mei Lin,C-001,1.7,2.0,False
+T-10484,2025-04-20,2025-04-20,Network,Medium,Network Ops,Naomi Redhouse,C-013,0.6,5.0,False
+T-10485,2025-04-21,2025-04-21,Hardware,High,Deskside,Diego Ramos,C-035,2.3,3.0,True
+T-10486,2025-04-21,2025-04-21,Hardware,Medium,Deskside,Ethan Cole,C-003,0.6,3.0,False
+T-10487,2025-04-21,2025-04-21,Accounts,Medium,Deskside,Sofia Reyes,C-039,1.6,2.0,False
+T-10488,2025-04-21,2025-04-21,Security,Low,Deskside,Diego Ramos,C-013,2.1,4.0,False
+T-10489,2025-04-22,2025-04-22,Accounts,Low,Deskside,Sofia Reyes,C-014,1.2,,True
+T-10490,2025-04-25,2025-04-25,Hardware,Medium,Deskside,Priya Sharma,C-013,3.1,,True
+T-10491,2025-04-26,2025-04-26,Network,Critical,Network Ops,Amara Okafor,C-037,1.6,5.0,False
+T-10492,2025-04-28,2025-04-28,Accounts,Medium,Deskside,Malik Johnson,C-001,6.0,4.0,False
+T-10493,2025-04-29,2025-04-29,Network,Medium,Deskside,Diego Ramos,C-008,2.4,3.0,False
+T-10494,2025-05-02,2025-05-02,Hardware,High,Deskside,Ethan Cole,C-004,1.5,2.0,False
+T-10495,2025-05-03,2025-05-03,Software,Medium,Network Ops,Amara Okafor,C-031,1.0,3.0,False
+T-10496,2025-05-05,2025-05-05,Software,Critical,Deskside,Sofia Reyes,C-019,2.8,,True
+T-10497,2025-05-05,2025-05-05,Network,High,Deskside,Ethan Cole,C-001,2.9,5.0,False
+T-10498,2025-05-08,2025-05-09,Network,Low,Deskside,Diego Ramos,C-022,9.1,5.0,False
+T-10499,2025-05-08,2025-05-08,Network,Medium,Deskside,Malik Johnson,C-035,1.8,5.0,True
+T-10500,2025-05-09,2025-05-09,Hardware,High,Deskside,Priya Sharma,C-005,4.6,5.0,True
+T-10501,2025-05-10,2025-05-10,Network,High,Deskside,Malik Johnson,C-030,1.2,5.0,False
+T-10502,2025-05-10,2025-05-10,Network,Medium,Network Ops,Mei Lin,C-019,1.0,2.0,True
+T-10503,2025-05-11,2025-05-11,Software,High,Network Ops,Mei Lin,C-006,0.9,3.0,False
+T-10504,2025-05-12,2025-05-13,Accounts,Medium,Deskside,Priya Sharma,C-032,15.9,1.0,False
+T-10505,2025-05-12,2025-05-13,Network,Medium,Network Ops,Amara Okafor,C-005,9.4,5.0,False
+T-10506,2025-05-14,2025-05-14,Network,Medium,Deskside,Ethan Cole,C-012,4.2,4.0,False
+T-10507,2025-05-16,2025-05-16,Hardware,Medium,Network Ops,Naomi Redhouse,C-009,1.5,3.0,True
+T-10508,2025-05-17,2025-05-17,Software,Low,Deskside,Ethan Cole,C-033,1.3,5.0,False
+T-10509,2025-05-17,2025-05-17,Hardware,Critical,Deskside,Ethan Cole,C-001,1.9,2.0,False
+T-10510,2025-05-18,2025-05-18,Software,Medium,Deskside,Diego Ramos,C-004,2.9,,True
+T-10511,2025-05-20,2025-05-21,Software,Low,Deskside,Ethan Cole,C-034,12.2,5.0,False
+T-10512,2025-05-22,2025-05-22,Accounts,High,Deskside,Diego Ramos,C-024,1.6,2.0,False
+T-10513,2025-05-23,2025-05-23,Software,High,Deskside,Diego Ramos,C-037,5.9,,True
+T-10514,2025-05-26,2025-05-26,Hardware,Medium,Network Ops,Amara Okafor,C-020,5.7,4.0,True
+T-10515,2025-05-28,2025-05-28,Hardware,High,Deskside,Sofia Reyes,C-022,4.1,5.0,False
+T-10516,2025-05-29,2025-05-30,Software,Medium,Deskside,Ethan Cole,C-028,10.0,,True
+T-10517,2025-05-30,2025-05-30,Security,Medium,Deskside,Priya Sharma,C-003,5.9,4.0,True
+T-10518,2025-05-31,2025-05-31,Software,Low,Network Ops,Amara Okafor,C-033,5.2,5.0,True
+T-10519,2025-05-31,2025-05-31,Network,Medium,Network Ops,Naomi Redhouse,C-010,3.7,3.0,False
+T-10520,2025-05-31,2025-05-31,Hardware,Critical,Network Ops,Amara Okafor,C-023,7.1,4.0,False
+T-10521,2025-06-01,2025-06-01,Hardware,Medium,Deskside,Diego Ramos,C-019,5.4,4.0,False
+T-10522,2025-06-04,2025-06-04,Software,Medium,Network Ops,Naomi Redhouse,C-001,1.6,5.0,False
+T-10523,2025-06-05,2025-06-05,Hardware,High,Network Ops,Naomi Redhouse,C-005,2.0,5.0,False
+T-10524,2025-06-05,2025-06-05,Software,Medium,Deskside,Priya Sharma,C-012,2.0,4.0,False
+T-10525,2025-06-06,2025-06-07,Software,Medium,Deskside,Priya Sharma,C-011,9.2,2.0,False
+T-10526,2025-06-07,2025-06-07,Hardware,Low,Deskside,Sofia Reyes,C-020,3.3,5.0,False
+T-10527,2025-06-08,2025-06-08,Security,High,Network Ops,Amara Okafor,C-026,1.7,4.0,False
+T-10528,2025-06-11,2025-06-12,Software,Low,Deskside,Sofia Reyes,C-018,13.1,2.0,False
+T-10529,2025-06-11,2025-06-11,Security,Medium,Network Ops,Mei Lin,C-024,3.0,1.0,False
+T-10530,2025-06-12,2025-06-12,Accounts,Medium,Network Ops,Amara Okafor,C-017,6.1,4.0,False
+T-10531,2025-06-12,2025-06-12,Software,Medium,Deskside,Diego Ramos,C-010,4.7,5.0,False
+T-10532,2025-06-12,2025-06-12,Software,High,Deskside,Priya Sharma,C-040,1.6,,False
+T-10533,2025-06-13,2025-06-13,Software,Medium,Deskside,Diego Ramos,C-007,7.4,3.0,True
+T-10534,2025-06-15,2025-06-15,Hardware,High,Deskside,Ethan Cole,C-023,2.8,3.0,False
+T-10535,2025-06-17,2025-06-18,Software,High,Network Ops,Amara Okafor,C-008,9.0,5.0,False
+T-10536,2025-06-18,2025-06-18,Security,Medium,Network Ops,Naomi Redhouse,C-029,3.1,3.0,False
+T-10537,2025-06-18,2025-06-19,Software,Medium,Deskside,Ethan Cole,C-028,10.9,2.0,True
+T-10538,2025-06-19,2025-06-22,Software,Medium,Deskside,Malik Johnson,C-002,27.4,4.0,False
+T-10539,2025-06-21,2025-06-21,Hardware,Critical,Network Ops,Mei Lin,C-015,1.8,4.0,False
+T-10540,2025-06-22,2025-06-23,Software,High,Network Ops,Naomi Redhouse,C-003,8.0,5.0,True
+T-10541,2025-06-22,2025-06-22,Accounts,Medium,Network Ops,Naomi Redhouse,C-013,2.4,3.0,False
+T-10542,2025-06-23,2025-06-23,Network,Medium,Deskside,Priya Sharma,C-037,0.6,,True
+T-10543,2025-06-23,2025-06-24,Software,Medium,Deskside,Ethan Cole,C-032,9.3,5.0,False
+T-10544,2025-06-23,2025-06-23,Software,High,Network Ops,Amara Okafor,C-004,2.1,3.0,False
+T-10545,2025-06-24,2025-06-24,Network,Critical,Deskside,Diego Ramos,C-010,3.5,1.0,True
+T-10546,2025-06-25,2025-06-25,Accounts,High,Network Ops,Mei Lin,C-001,3.3,4.0,False
+T-10547,2025-06-26,2025-06-26,Accounts,Medium,Deskside,Priya Sharma,C-018,2.6,5.0,True
+T-10548,2025-06-26,2025-06-26,Hardware,Medium,Network Ops,Amara Okafor,C-013,2.0,4.0,True
+T-10549,2025-06-27,2025-06-27,Hardware,Medium,Network Ops,Amara Okafor,C-015,1.5,5.0,False
+T-10550,2025-06-27,2025-06-27,Hardware,Medium,Deskside,Diego Ramos,C-021,5.9,3.0,True
+T-10551,2025-06-27,2025-06-27,Network,High,Deskside,Priya Sharma,C-031,2.8,,True
+T-10552,2025-07-01,2025-07-01,Hardware,High,Network Ops,Mei Lin,C-026,4.1,3.0,True
+T-10553,2025-07-07,2025-07-07,Network,Medium,Deskside,Malik Johnson,C-013,1.3,4.0,False
+T-10554,2025-07-07,2025-07-07,Software,Critical,Network Ops,Mei Lin,C-030,1.7,5.0,False
+T-10555,2025-07-07,2025-07-07,Accounts,High,Deskside,Sofia Reyes,C-040,1.0,,False
+T-10556,2025-07-08,2025-07-08,Network,Low,Network Ops,Mei Lin,C-019,7.9,,False
+T-10557,2025-07-08,2025-07-08,Hardware,Low,Deskside,Priya Sharma,C-003,1.5,,False
+T-10558,2025-07-09,2025-07-09,Accounts,Medium,Network Ops,Amara Okafor,C-021,1.4,5.0,False
+T-10559,2025-07-09,2025-07-09,Network,Medium,Deskside,Sofia Reyes,C-025,7.9,5.0,False
+T-10560,2025-07-11,2025-07-11,Hardware,Medium,Deskside,Priya Sharma,C-016,3.0,4.0,False
+T-10561,2025-07-11,2025-07-11,Hardware,Critical,Network Ops,Amara Okafor,C-006,1.1,2.0,False
+T-10562,2025-07-11,2025-07-11,Network,Medium,Deskside,Ethan Cole,C-003,1.3,5.0,True
+T-10563,2025-07-14,2025-07-15,Software,High,Deskside,Malik Johnson,C-036,10.6,5.0,True
+T-10564,2025-07-14,2025-07-14,Accounts,Critical,Network Ops,Amara Okafor,C-010,2.1,4.0,False
+T-10565,2025-07-15,2025-07-15,Hardware,Medium,Network Ops,Naomi Redhouse,C-027,3.6,,False
+T-10566,2025-07-16,2025-07-16,Software,High,Network Ops,Amara Okafor,C-019,1.4,,True
+T-10567,2025-07-16,2025-07-17,Software,Low,Deskside,Ethan Cole,C-011,12.1,5.0,False
+T-10568,2025-07-17,2025-07-18,Hardware,Low,Deskside,Sofia Reyes,C-035,11.0,5.0,False
+T-10569,2025-07-18,2025-07-18,Security,Medium,Deskside,Malik Johnson,C-014,1.7,3.0,False
+T-10570,2025-07-18,2025-07-18,Software,High,Network Ops,Mei Lin,C-027,5.3,,False
+T-10571,2025-07-20,2025-07-20,Network,Medium,Network Ops,Amara Okafor,C-005,2.6,4.0,True
+T-10572,2025-07-20,2025-07-20,Hardware,Low,Network Ops,Naomi Redhouse,C-012,0.7,,False
+T-10573,2025-07-21,2025-07-21,Hardware,Low,Network Ops,Mei Lin,C-020,2.3,5.0,False
+T-10574,2025-07-21,2025-07-21,Software,Critical,Network Ops,Amara Okafor,C-024,1.8,,False
+T-10575,2025-07-22,2025-07-22,Hardware,Medium,Deskside,Sofia Reyes,C-029,1.4,4.0,False
+T-10576,2025-07-23,2025-07-23,Network,Medium,Network Ops,Naomi Redhouse,C-018,2.0,4.0,True
+T-10577,2025-07-24,2025-07-24,Software,Low,Network Ops,Mei Lin,C-027,1.2,5.0,False
+T-10578,2025-07-25,2025-07-25,Hardware,Critical,Network Ops,Naomi Redhouse,C-019,7.9,,True
+T-10579,2025-07-25,2025-07-25,Accounts,Medium,Network Ops,Mei Lin,C-018,6.6,2.0,False
+T-10580,2025-07-26,2025-07-26,Hardware,Medium,Network Ops,Naomi Redhouse,C-002,1.1,4.0,True
+T-10581,2025-07-27,2025-07-27,Hardware,Low,Network Ops,Naomi Redhouse,C-003,1.9,,True
+T-10582,2025-07-28,2025-07-28,Network,Medium,Deskside,Diego Ramos,C-028,0.8,4.0,True
+T-10583,2025-07-28,2025-07-28,Accounts,Medium,Deskside,Priya Sharma,C-015,4.2,,True
+T-10584,2025-07-31,2025-07-31,Hardware,Low,Network Ops,Mei Lin,C-004,4.1,5.0,False
+T-10585,2025-07-31,2025-08-02,Software,Low,Deskside,Sofia Reyes,C-037,18.1,4.0,False
+T-10586,2025-07-31,2025-08-01,Hardware,Medium,Deskside,Priya Sharma,C-024,13.2,4.0,False
+T-10587,2025-08-07,2025-08-07,Software,High,Deskside,Diego Ramos,C-003,0.8,5.0,False
+T-10588,2025-08-09,2025-08-10,Accounts,High,Network Ops,Amara Okafor,C-031,12.3,5.0,False
+T-10589,2025-08-09,2025-08-09,Software,High,Deskside,Ethan Cole,C-030,1.0,4.0,True
+T-10590,2025-08-10,2025-08-10,Security,Low,Deskside,Sofia Reyes,C-006,1.5,5.0,False
+T-10591,2025-08-11,2025-08-11,Hardware,Critical,Deskside,Malik Johnson,C-039,5.5,4.0,False
+T-10592,2025-08-12,2025-08-12,Accounts,Medium,Deskside,Malik Johnson,C-031,1.6,4.0,False
+T-10593,2025-08-13,2025-08-14,Hardware,Low,Network Ops,Amara Okafor,C-004,9.3,3.0,False
+T-10594,2025-08-13,2025-08-13,Software,Low,Deskside,Malik Johnson,C-037,5.6,,False
+T-10595,2025-08-13,2025-08-13,Security,Low,Deskside,Priya Sharma,C-015,1.9,4.0,False
+T-10596,2025-08-14,2025-08-14,Software,Medium,Deskside,Diego Ramos,C-022,5.1,5.0,True
+T-10597,2025-08-15,2025-08-15,Network,Medium,Network Ops,Naomi Redhouse,C-029,1.0,5.0,False
+T-10598,2025-08-15,2025-08-16,Accounts,Medium,Deskside,Diego Ramos,C-033,8.5,4.0,False
+T-10599,2025-08-16,2025-08-16,Hardware,Medium,Network Ops,Amara Okafor,C-017,1.9,5.0,False
+T-10600,2025-08-17,2025-08-18,Software,Critical,Network Ops,Mei Lin,C-009,8.4,5.0,False
+T-10601,2025-08-18,2025-08-18,Network,High,Network Ops,Mei Lin,C-006,1.3,5.0,True
+T-10602,2025-08-18,2025-08-18,Accounts,High,Deskside,Diego Ramos,C-006,2.1,5.0,False
+T-10603,2025-08-19,2025-08-20,Network,Medium,Deskside,Diego Ramos,C-032,14.9,2.0,False
+T-10604,2025-08-20,2025-08-20,Hardware,Low,Deskside,Ethan Cole,C-034,5.3,4.0,False
+T-10605,2025-08-24,2025-08-24,Security,High,Deskside,Sofia Reyes,C-037,0.6,5.0,False
+T-10606,2025-08-25,2025-08-26,Hardware,Critical,Deskside,Priya Sharma,C-022,15.0,5.0,True
+T-10607,2025-08-26,2025-08-27,Security,High,Network Ops,Amara Okafor,C-002,8.9,3.0,True
+T-10608,2025-08-26,2025-08-26,Hardware,Low,Network Ops,Naomi Redhouse,C-005,4.4,5.0,False
+T-10609,2025-08-26,2025-08-27,Software,High,Deskside,Priya Sharma,C-028,9.5,,True
+T-10610,2025-08-26,2025-08-26,Hardware,High,Deskside,Malik Johnson,C-038,1.5,5.0,False
+T-10611,2025-08-28,2025-08-28,Network,Medium,Network Ops,Mei Lin,C-033,3.2,4.0,True
+T-10612,2025-08-28,2025-08-28,Hardware,Medium,Network Ops,Naomi Redhouse,C-023,0.6,4.0,False
+T-10613,2025-08-29,2025-08-29,Accounts,Low,Deskside,Malik Johnson,C-002,0.9,4.0,True
+T-10614,2025-08-31,2025-08-31,Software,Low,Network Ops,Amara Okafor,C-038,3.0,3.0,False
+T-10615,2025-09-04,2025-09-04,Hardware,Critical,Deskside,Priya Sharma,C-025,2.5,5.0,False
+T-10616,2025-09-07,2025-09-07,Accounts,Medium,Deskside,Malik Johnson,C-011,2.1,,True
+T-10617,2025-09-08,2025-09-08,Hardware,High,Deskside,Malik Johnson,C-029,0.5,4.0,True
+T-10618,2025-09-09,2025-09-09,Accounts,Low,Deskside,Diego Ramos,C-013,1.2,,True
+T-10619,2025-09-09,2025-09-11,Hardware,Medium,Deskside,Malik Johnson,C-039,17.7,4.0,False
+T-10620,2025-09-10,2025-09-10,Software,Medium,Deskside,Diego Ramos,C-009,0.7,3.0,False
+T-10621,2025-09-10,2025-09-10,Security,Medium,Network Ops,Mei Lin,C-005,3.4,,False
+T-10622,2025-09-11,2025-09-11,Security,High,Network Ops,Amara Okafor,C-017,3.6,5.0,False
+T-10623,2025-09-12,2025-09-12,Software,Medium,Deskside,Ethan Cole,C-038,5.9,3.0,False
+T-10624,2025-09-12,2025-09-12,Security,Medium,Deskside,Malik Johnson,C-004,1.5,3.0,False
+T-10625,2025-09-14,2025-09-14,Software,Low,Deskside,Diego Ramos,C-006,5.2,3.0,False
+T-10626,2025-09-15,2025-09-15,Network,High,Deskside,Ethan Cole,C-038,0.8,,False
+T-10627,2025-09-18,2025-09-19,Hardware,Medium,Network Ops,Amara Okafor,C-030,10.4,4.0,False
+T-10628,2025-09-19,2025-09-19,Security,High,Network Ops,Mei Lin,C-001,1.6,4.0,True
+T-10629,2025-09-20,2025-09-20,Hardware,Medium,Deskside,Sofia Reyes,C-018,2.9,5.0,False
+T-10630,2025-09-21,2025-09-21,Network,High,Network Ops,Mei Lin,C-018,5.0,5.0,False
+T-10631,2025-09-23,2025-09-23,Hardware,High,Network Ops,Naomi Redhouse,C-003,2.4,2.0,False
+T-10632,2025-09-24,2025-09-24,Software,Medium,Deskside,Diego Ramos,C-007,3.9,,True
+T-10633,2025-09-24,2025-09-24,Network,High,Deskside,Priya Sharma,C-036,6.0,5.0,False
+T-10634,2025-09-25,2025-09-27,Hardware,High,Deskside,Malik Johnson,C-010,20.7,5.0,False
+T-10635,2025-09-26,2025-09-26,Accounts,High,Deskside,Malik Johnson,C-009,3.9,5.0,False
+T-10636,2025-09-28,2025-09-28,Accounts,Medium,Network Ops,Amara Okafor,C-017,2.0,2.0,False
+T-10637,2025-09-29,2025-09-29,Hardware,High,Network Ops,Amara Okafor,C-011,1.6,,True
+T-10638,2025-10-01,2025-10-01,Security,Medium,Deskside,Ethan Cole,C-001,4.4,,False
+T-10639,2025-10-03,2025-10-03,Software,Low,Deskside,Malik Johnson,C-012,6.6,4.0,False
+T-10640,2025-10-05,2025-10-05,Software,Critical,Deskside,Diego Ramos,C-009,2.1,5.0,False
+T-10641,2025-10-07,2025-10-07,Hardware,Low,Network Ops,Amara Okafor,C-026,2.1,2.0,False
+T-10642,2025-10-08,2025-10-08,Software,Low,Deskside,Ethan Cole,C-024,3.8,,True
+T-10643,2025-10-09,2025-10-09,Accounts,Medium,Deskside,Ethan Cole,C-018,4.7,4.0,False
+T-10644,2025-10-10,2025-10-10,Accounts,High,Deskside,Sofia Reyes,C-023,1.7,,False
+T-10645,2025-10-13,2025-10-14,Hardware,Critical,Network Ops,Mei Lin,C-010,10.3,5.0,False
+T-10646,2025-10-14,2025-10-15,Accounts,Medium,Deskside,Diego Ramos,C-038,8.0,5.0,True
+T-10647,2025-10-14,2025-10-14,Hardware,Medium,Deskside,Sofia Reyes,C-030,2.0,4.0,False
+T-10648,2025-10-15,2025-10-15,Software,Medium,Network Ops,Mei Lin,C-009,5.2,5.0,True
+T-10649,2025-10-15,2025-10-15,Hardware,Medium,Deskside,Priya Sharma,C-010,4.7,5.0,False
+T-10650,2025-10-16,2025-10-16,Hardware,Critical,Deskside,Priya Sharma,C-033,2.9,3.0,False
+T-10651,2025-10-17,2025-10-17,Network,Low,Network Ops,Amara Okafor,C-034,1.6,4.0,True
+T-10652,2025-10-20,2025-10-21,Software,Low,Deskside,Sofia Reyes,C-001,14.7,4.0,False
+T-10653,2025-10-22,2025-10-22,Hardware,High,Deskside,Ethan Cole,C-023,7.6,4.0,False
+T-10654,2025-10-23,2025-10-23,Hardware,High,Network Ops,Amara Okafor,C-036,3.4,,True
+T-10655,2025-10-23,2025-10-23,Security,Critical,Network Ops,Naomi Redhouse,C-007,2.7,3.0,True
+T-10656,2025-10-25,2025-10-25,Software,Low,Deskside,Sofia Reyes,C-034,2.4,3.0,True
+T-10657,2025-10-26,2025-10-26,Network,Critical,Deskside,Malik Johnson,C-010,6.5,3.0,False
+T-10658,2025-10-28,2025-10-30,Software,High,Deskside,Priya Sharma,C-031,18.9,,True
+T-10659,2025-10-29,2025-10-29,Network,High,Deskside,Ethan Cole,C-028,3.1,4.0,False
+T-10660,2025-10-30,2025-10-30,Hardware,High,Deskside,Diego Ramos,C-009,3.4,5.0,False
+T-10661,2025-10-31,2025-10-31,Hardware,Low,Deskside,Sofia Reyes,C-029,2.6,5.0,False
+T-10662,2025-11-02,2025-11-02,Software,Low,Deskside,Ethan Cole,C-028,4.5,1.0,False
+T-10663,2025-11-04,2025-11-04,Network,High,Network Ops,Mei Lin,C-008,4.4,3.0,False
+T-10664,2025-11-07,2025-11-07,Accounts,Low,Network Ops,Mei Lin,C-027,4.8,5.0,False
+T-10665,2025-11-07,2025-11-08,Hardware,Critical,Deskside,Ethan Cole,C-018,11.6,,False
+T-10666,2025-11-07,2025-11-07,Security,High,Network Ops,Amara Okafor,C-026,3.7,4.0,False
+T-10667,2025-11-11,2025-11-11,Software,High,Network Ops,Mei Lin,C-002,3.8,3.0,False
+T-10668,2025-11-12,2025-11-13,Network,Critical,Deskside,Malik Johnson,C-034,13.8,1.0,False
+T-10669,2025-11-13,2025-11-13,Hardware,High,Deskside,Diego Ramos,C-010,7.5,3.0,True
+T-10670,2025-11-15,2025-11-15,Network,Low,Deskside,Diego Ramos,C-032,5.5,5.0,False
+T-10671,2025-11-15,2025-11-16,Hardware,Low,Network Ops,Mei Lin,C-031,10.8,3.0,True
+T-10672,2025-11-15,2025-11-15,Hardware,Low,Network Ops,Amara Okafor,C-033,7.4,4.0,False
+T-10673,2025-11-16,2025-11-16,Software,High,Network Ops,Amara Okafor,C-008,0.8,4.0,False
+T-10674,2025-11-16,2025-11-16,Security,Medium,Network Ops,Mei Lin,C-012,2.5,5.0,False
+T-10675,2025-11-16,2025-11-16,Software,Medium,Network Ops,Naomi Redhouse,C-008,1.2,,False
+T-10676,2025-11-18,2025-11-18,Hardware,Medium,Network Ops,Amara Okafor,C-019,1.2,3.0,True
+T-10677,2025-11-18,2025-11-18,Network,Low,Network Ops,Amara Okafor,C-024,0.8,4.0,False
+T-10678,2025-11-18,2025-11-18,Hardware,High,Deskside,Ethan Cole,C-021,3.5,4.0,False
+T-10679,2025-11-20,2025-11-20,Accounts,Low,Deskside,Ethan Cole,C-012,5.0,5.0,False
+T-10680,2025-11-20,2025-11-20,Hardware,Medium,Deskside,Malik Johnson,C-039,2.5,1.0,False
+T-10681,2025-11-21,2025-11-22,Accounts,Low,Network Ops,Naomi Redhouse,C-008,11.6,4.0,False
+T-10682,2025-11-21,2025-11-21,Accounts,High,Deskside,Sofia Reyes,C-035,4.0,,True
+T-10683,2025-11-21,2025-11-21,Software,Low,Network Ops,Amara Okafor,C-028,0.3,,True
+T-10684,2025-11-22,2025-11-22,Software,Medium,Deskside,Malik Johnson,C-004,4.6,4.0,False
+T-10685,2025-11-22,2025-11-22,Hardware,Medium,Deskside,Priya Sharma,C-032,6.0,,True
+T-10686,2025-11-23,2025-11-23,Security,Low,Deskside,Ethan Cole,C-008,1.8,4.0,False
+T-10687,2025-11-23,2025-11-23,Accounts,Low,Network Ops,Mei Lin,C-031,1.7,5.0,False
+T-10688,2025-11-25,2025-11-25,Network,Medium,Deskside,Diego Ramos,C-026,3.6,,True
+T-10689,2025-11-25,2025-11-25,Hardware,Medium,Deskside,Priya Sharma,C-033,2.2,1.0,False
+T-10690,2025-11-26,2025-11-26,Accounts,High,Deskside,Diego Ramos,C-020,2.4,3.0,False
+T-10691,2025-11-28,2025-11-29,Software,Medium,Network Ops,Naomi Redhouse,C-035,10.5,1.0,False
+T-10692,2025-12-02,2025-12-02,Hardware,Medium,Network Ops,Naomi Redhouse,C-021,1.8,,True
+T-10693,2025-12-02,2025-12-02,Hardware,Low,Network Ops,Mei Lin,C-027,7.5,5.0,True
+T-10694,2025-12-05,2025-12-05,Hardware,Medium,Deskside,Ethan Cole,C-038,1.4,3.0,False
+T-10695,2025-12-06,2025-12-06,Software,Medium,Deskside,Sofia Reyes,C-031,3.6,1.0,True
+T-10696,2025-12-09,2025-12-09,Hardware,High,Deskside,Diego Ramos,C-027,1.1,4.0,True
+T-10697,2025-12-09,2025-12-09,Network,Medium,Deskside,Sofia Reyes,C-035,3.4,4.0,True
+T-10698,2025-12-12,2025-12-12,Software,Medium,Network Ops,Mei Lin,C-020,2.9,5.0,True
+T-10699,2025-12-13,2025-12-13,Security,Medium,Deskside,Priya Sharma,C-020,3.3,,False
+T-10700,2025-12-13,2025-12-13,Hardware,High,Deskside,Ethan Cole,C-001,1.8,4.0,True
+T-10701,2025-12-14,2025-12-14,Hardware,Low,Network Ops,Amara Okafor,C-027,1.0,,True
+T-10702,2025-12-14,2025-12-14,Accounts,High,Deskside,Priya Sharma,C-027,3.3,,False
+T-10703,2025-12-14,2025-12-14,Network,Low,Network Ops,Mei Lin,C-037,7.1,4.0,False
+T-10704,2025-12-14,2025-12-14,Accounts,Low,Deskside,Priya Sharma,C-013,6.7,5.0,False
+T-10705,2025-12-15,2025-12-15,Hardware,Low,Network Ops,Mei Lin,C-031,1.5,4.0,False
+T-10706,2025-12-15,2025-12-15,Hardware,Medium,Deskside,Sofia Reyes,C-039,2.6,,False
+T-10707,2025-12-15,2025-12-15,Hardware,Medium,Network Ops,Amara Okafor,C-007,1.6,5.0,False
+T-10708,2025-12-17,2025-12-17,Network,Medium,Network Ops,Mei Lin,C-040,4.1,4.0,True
+T-10709,2025-12-19,2025-12-19,Security,Medium,Network Ops,Amara Okafor,C-016,3.6,5.0,False
+T-10710,2025-12-22,2025-12-22,Software,High,Network Ops,Naomi Redhouse,C-001,2.5,,False
+T-10711,2025-12-23,2025-12-23,Hardware,Low,Network Ops,Amara Okafor,C-030,5.9,1.0,False
+T-10712,2025-12-24,2025-12-24,Network,Low,Network Ops,Mei Lin,C-026,5.7,1.0,False
+T-10713,2025-12-24,2025-12-24,Accounts,Low,Network Ops,Naomi Redhouse,C-031,3.8,4.0,False
+T-10714,2025-12-28,2025-12-28,Hardware,Medium,Network Ops,Naomi Redhouse,C-021,2.2,,True
+T-10715,2025-12-28,2025-12-28,Hardware,Medium,Network Ops,Naomi Redhouse,C-038,0.7,,False
+T-10716,2025-12-29,2025-12-29,Network,High,Network Ops,Naomi Redhouse,C-037,5.4,4.0,False
+T-10717,2025-12-30,2025-12-30,Software,Medium,Deskside,Diego Ramos,C-002,1.9,3.0,True
+T-10718,2025-12-31,2026-01-03,Accounts,Low,Deskside,Priya Sharma,C-015,28.5,5.0,False
+T-10719,2026-01-03,2026-01-06,Network,Low,Deskside,Priya Sharma,C-040,26.7,5.0,False
+T-10720,2026-01-04,2026-01-04,Hardware,Medium,Deskside,Sofia Reyes,C-012,2.5,3.0,False
+T-10721,2026-01-04,2026-01-05,Security,Medium,Deskside,Ethan Cole,C-004,15.1,4.0,False
+T-10722,2026-01-05,2026-01-05,Security,High,Deskside,Sofia Reyes,C-034,2.4,4.0,True
+T-10723,2026-01-05,2026-01-05,Hardware,Medium,Network Ops,Amara Okafor,C-017,4.3,,False
+T-10724,2026-01-06,2026-01-06,Network,High,Deskside,Diego Ramos,C-002,0.8,,True
+T-10725,2026-01-06,2026-01-07,Security,Medium,Deskside,Priya Sharma,C-023,8.6,,True
+T-10726,2026-01-06,2026-01-06,Hardware,Medium,Network Ops,Amara Okafor,C-035,5.7,3.0,True
+T-10727,2026-01-08,2026-01-08,Accounts,Low,Deskside,Ethan Cole,C-027,1.1,5.0,False
+T-10728,2026-01-09,2026-01-09,Hardware,Low,Deskside,Malik Johnson,C-023,1.8,4.0,False
+T-10729,2026-01-11,2026-01-11,Software,Low,Deskside,Ethan Cole,C-013,7.8,4.0,False
+T-10730,2026-01-11,2026-01-11,Software,Low,Network Ops,Mei Lin,C-008,1.6,,True
+T-10731,2026-01-12,2026-01-12,Hardware,High,Network Ops,Naomi Redhouse,C-021,1.9,,False
+T-10732,2026-01-13,2026-01-13,Software,Medium,Deskside,Sofia Reyes,C-020,7.8,4.0,False
+T-10733,2026-01-15,2026-01-16,Hardware,Low,Deskside,Malik Johnson,C-021,10.2,,True
+T-10734,2026-01-16,2026-01-16,Hardware,Medium,Deskside,Malik Johnson,C-007,5.6,5.0,False
+T-10735,2026-01-16,2026-01-16,Software,Critical,Deskside,Malik Johnson,C-014,2.5,5.0,False
+T-10736,2026-01-17,2026-01-17,Software,Medium,Deskside,Sofia Reyes,C-026,6.1,4.0,False
+T-10737,2026-01-18,2026-01-18,Hardware,Low,Network Ops,Naomi Redhouse,C-040,1.8,4.0,False
+T-10738,2026-01-20,2026-01-20,Software,Low,Network Ops,Mei Lin,C-011,3.9,5.0,True
+T-10739,2026-01-21,2026-01-21,Accounts,Low,Network Ops,Naomi Redhouse,C-026,0.9,4.0,True
+T-10740,2026-01-22,2026-01-22,Hardware,High,Deskside,Diego Ramos,C-007,1.8,5.0,False
+T-10741,2026-01-24,2026-01-24,Hardware,Medium,Network Ops,Naomi Redhouse,C-025,1.2,5.0,True
+T-10742,2026-01-24,2026-01-24,Hardware,Low,Network Ops,Mei Lin,C-009,1.3,5.0,False
+T-10743,2026-01-25,2026-01-25,Network,Critical,Deskside,Sofia Reyes,C-001,5.3,3.0,False
+T-10744,2026-01-26,2026-01-27,Accounts,High,Network Ops,Naomi Redhouse,C-025,9.1,3.0,False
+T-10745,2026-01-27,2026-01-27,Accounts,High,Network Ops,Naomi Redhouse,C-028,4.7,5.0,False
+T-10746,2026-01-30,2026-01-30,Network,Medium,Deskside,Sofia Reyes,C-013,2.7,,True
+T-10747,2026-01-31,2026-01-31,Security,High,Deskside,Diego Ramos,C-036,3.8,4.0,True
+T-10748,2026-02-02,2026-02-02,Accounts,Medium,Deskside,Malik Johnson,C-035,0.3,4.0,True
+T-10749,2026-02-03,2026-02-03,Network,Medium,Deskside,Priya Sharma,C-022,5.2,5.0,False
+T-10750,2026-02-03,2026-02-03,Software,High,Network Ops,Naomi Redhouse,C-039,4.0,,True
+T-10751,2026-02-03,2026-02-03,Network,Medium,Network Ops,Naomi Redhouse,C-008,5.7,1.0,False
+T-10752,2026-02-05,2026-02-05,Hardware,High,Deskside,Malik Johnson,C-025,1.6,5.0,False
+T-10753,2026-02-05,2026-02-05,Security,Medium,Deskside,Priya Sharma,C-011,1.2,4.0,False
+T-10754,2026-02-06,2026-02-06,Accounts,High,Deskside,Malik Johnson,C-030,2.9,4.0,False
+T-10755,2026-02-08,2026-02-08,Hardware,High,Network Ops,Naomi Redhouse,C-035,7.3,3.0,False
+T-10756,2026-02-12,2026-02-12,Software,Medium,Deskside,Ethan Cole,C-025,0.4,4.0,False
+T-10757,2026-02-12,2026-02-12,Security,High,Deskside,Ethan Cole,C-002,0.8,4.0,False
+T-10758,2026-02-14,2026-02-14,Accounts,Medium,Deskside,Diego Ramos,C-028,7.4,4.0,False
+T-10759,2026-02-15,2026-02-15,Accounts,High,Deskside,Malik Johnson,C-005,3.2,4.0,False
+T-10760,2026-02-15,2026-02-17,Hardware,Low,Deskside,Malik Johnson,C-032,18.6,5.0,False
+T-10761,2026-02-15,2026-02-15,Network,Low,Deskside,Priya Sharma,C-028,1.5,4.0,False
+T-10762,2026-02-15,2026-02-15,Hardware,High,Deskside,Malik Johnson,C-019,3.0,2.0,False
+T-10763,2026-02-16,2026-02-16,Software,Medium,Deskside,Sofia Reyes,C-015,7.1,1.0,False
+T-10764,2026-02-16,2026-02-16,Hardware,Low,Deskside,Priya Sharma,C-016,1.8,5.0,True
+T-10765,2026-02-17,2026-02-17,Hardware,Medium,Deskside,Priya Sharma,C-007,2.2,,False
+T-10766,2026-02-21,2026-02-23,Hardware,Critical,Network Ops,Amara Okafor,C-011,23.0,4.0,False
+T-10767,2026-02-21,2026-02-22,Hardware,Low,Network Ops,Naomi Redhouse,C-004,10.6,4.0,True
+T-10768,2026-02-23,2026-02-23,Software,Medium,Network Ops,Naomi Redhouse,C-032,3.0,5.0,False
+T-10769,2026-02-25,2026-02-25,Software,Low,Network Ops,Amara Okafor,C-022,2.8,4.0,False
+T-10770,2026-02-25,2026-02-26,Software,Medium,Deskside,Malik Johnson,C-032,8.1,,True
+T-10771,2026-02-26,2026-02-26,Network,Medium,Deskside,Sofia Reyes,C-001,3.5,3.0,True
+T-10772,2026-03-01,2026-03-01,Software,High,Deskside,Ethan Cole,C-015,0.7,1.0,False
+T-10773,2026-03-01,2026-03-01,Network,Low,Network Ops,Naomi Redhouse,C-034,3.3,3.0,True
+T-10774,2026-03-02,2026-03-02,Hardware,Low,Deskside,Ethan Cole,C-021,2.3,1.0,False
+T-10775,2026-03-02,2026-03-02,Security,Low,Deskside,Diego Ramos,C-026,5.0,5.0,False
+T-10776,2026-03-03,2026-03-03,Software,Medium,Deskside,Ethan Cole,C-001,6.1,3.0,False
+T-10777,2026-03-03,2026-03-03,Security,Medium,Deskside,Diego Ramos,C-025,2.7,,True
+T-10778,2026-03-04,2026-03-04,Accounts,Low,Deskside,Priya Sharma,C-034,1.3,3.0,True
+T-10779,2026-03-06,2026-03-06,Security,Low,Deskside,Priya Sharma,C-017,1.8,4.0,False
+T-10780,2026-03-08,2026-03-08,Hardware,Low,Deskside,Malik Johnson,C-033,1.5,,True
+T-10781,2026-03-08,2026-03-08,Software,Low,Deskside,Sofia Reyes,C-009,5.4,5.0,False
+T-10782,2026-03-08,2026-03-08,Network,High,Network Ops,Amara Okafor,C-016,0.9,3.0,False
+T-10783,2026-03-09,2026-03-09,Hardware,Low,Deskside,Malik Johnson,C-037,7.6,,True
+T-10784,2026-03-13,2026-03-13,Hardware,Medium,Deskside,Malik Johnson,C-029,0.3,4.0,True
+T-10785,2026-03-14,2026-03-14,Hardware,Low,Network Ops,Amara Okafor,C-002,1.6,2.0,False
+T-10786,2026-03-14,2026-03-14,Software,Medium,Network Ops,Naomi Redhouse,C-039,4.5,4.0,False
+T-10787,2026-03-15,2026-03-15,Software,Critical,Network Ops,Naomi Redhouse,C-003,0.7,4.0,False
+T-10788,2026-03-15,2026-03-15,Software,Low,Network Ops,Mei Lin,C-036,2.2,,True
+T-10789,2026-03-16,2026-03-16,Network,High,Deskside,Ethan Cole,C-013,1.9,4.0,False
+T-10790,2026-03-16,2026-03-16,Software,Low,Deskside,Sofia Reyes,C-031,7.1,5.0,True
+T-10791,2026-03-18,2026-03-18,Accounts,Low,Deskside,Ethan Cole,C-037,3.6,,True
+T-10792,2026-03-18,2026-03-18,Hardware,High,Deskside,Diego Ramos,C-021,5.6,4.0,False
+T-10793,2026-03-21,2026-03-21,Software,Low,Deskside,Sofia Reyes,C-039,2.3,5.0,True
+T-10794,2026-03-21,2026-03-21,Software,Low,Deskside,Sofia Reyes,C-009,1.1,5.0,True
+T-10795,2026-03-22,2026-03-22,Hardware,Low,Deskside,Sofia Reyes,C-023,4.2,2.0,False
+T-10796,2026-03-23,2026-03-24,Software,High,Deskside,Malik Johnson,C-008,9.0,4.0,True
+T-10797,2026-03-23,2026-03-23,Hardware,Critical,Deskside,Sofia Reyes,C-038,3.1,5.0,False
+T-10798,2026-03-24,2026-03-24,Software,Medium,Deskside,Diego Ramos,C-035,4.5,4.0,False
+T-10799,2026-03-24,2026-03-24,Hardware,Medium,Deskside,Sofia Reyes,C-016,1.1,4.0,False
+T-10800,2026-03-24,2026-03-24,Hardware,Low,Network Ops,Naomi Redhouse,C-005,2.0,4.0,False
+T-10801,2026-03-25,2026-03-25,Accounts,High,Network Ops,Naomi Redhouse,C-012,4.2,3.0,False
+T-10802,2026-03-25,2026-03-25,Accounts,Medium,Deskside,Ethan Cole,C-017,1.3,1.0,False
+T-10803,2026-03-25,2026-03-25,Software,High,Deskside,Priya Sharma,C-013,1.9,3.0,False
+T-10804,2026-03-27,2026-03-27,Software,Medium,Network Ops,Amara Okafor,C-006,1.7,3.0,True
+T-10805,2026-03-29,2026-03-29,Hardware,Low,Deskside,Diego Ramos,C-021,2.4,5.0,False
+T-10806,2026-03-30,2026-03-31,Hardware,Low,Network Ops,Amara Okafor,C-002,8.5,5.0,False
+T-10807,2026-03-31,2026-03-31,Accounts,Low,Network Ops,Mei Lin,C-030,4.1,,True
+T-10808,2026-04-01,2026-04-01,Software,Medium,Network Ops,Amara Okafor,C-015,3.3,,True
+T-10809,2026-04-01,2026-04-02,Software,High,Network Ops,Mei Lin,C-038,12.2,5.0,False
+T-10810,2026-04-01,2026-04-01,Hardware,Low,Network Ops,Amara Okafor,C-005,7.9,4.0,False
+T-10811,2026-04-01,2026-04-01,Hardware,Critical,Network Ops,Amara Okafor,C-021,1.9,4.0,True
+T-10812,2026-04-03,2026-04-03,Accounts,High,Deskside,Ethan Cole,C-028,1.9,4.0,False
+T-10813,2026-04-03,2026-04-03,Software,Critical,Deskside,Priya Sharma,C-001,0.8,2.0,False
+T-10814,2026-04-05,2026-04-05,Software,Critical,Deskside,Ethan Cole,C-007,1.1,3.0,False
+T-10815,2026-04-05,2026-04-06,Hardware,Medium,Deskside,Ethan Cole,C-037,12.0,4.0,False
+T-10816,2026-04-06,2026-04-06,Hardware,Medium,Network Ops,Mei Lin,C-018,7.2,1.0,False
+T-10817,2026-04-07,2026-04-07,Hardware,Medium,Network Ops,Naomi Redhouse,C-037,2.3,2.0,False
+T-10818,2026-04-10,2026-04-10,Hardware,Critical,Deskside,Malik Johnson,C-020,2.9,5.0,False
+T-10819,2026-04-10,2026-04-10,Accounts,Critical,Deskside,Priya Sharma,C-024,1.1,2.0,False
+T-10820,2026-04-11,2026-04-11,Software,Medium,Network Ops,Mei Lin,C-020,2.0,5.0,False
+T-10821,2026-04-11,2026-04-11,Accounts,High,Deskside,Priya Sharma,C-024,3.2,3.0,True
+T-10822,2026-04-13,2026-04-15,Hardware,Medium,Network Ops,Naomi Redhouse,C-039,16.6,5.0,False
+T-10823,2026-04-14,2026-04-14,Network,High,Deskside,Malik Johnson,C-007,6.3,4.0,False
+T-10824,2026-04-15,2026-04-15,Software,Medium,Deskside,Diego Ramos,C-015,0.7,3.0,False
+T-10825,2026-04-15,2026-04-15,Accounts,Medium,Network Ops,Amara Okafor,C-015,3.1,,False
+T-10826,2026-04-15,2026-04-16,Network,Low,Network Ops,Amara Okafor,C-036,10.1,2.0,False
+T-10827,2026-04-17,2026-04-17,Software,Low,Network Ops,Naomi Redhouse,C-002,1.3,,True
+T-10828,2026-04-17,2026-04-17,Software,Medium,Deskside,Malik Johnson,C-015,3.8,3.0,True
+T-10829,2026-04-18,2026-04-18,Hardware,High,Network Ops,Mei Lin,C-031,5.1,5.0,False
+T-10830,2026-04-18,2026-04-18,Network,High,Network Ops,Naomi Redhouse,C-021,6.6,4.0,True
+T-10831,2026-04-20,2026-04-20,Hardware,Medium,Deskside,Diego Ramos,C-037,1.6,4.0,True
+T-10832,2026-04-21,2026-04-21,Network,Low,Deskside,Priya Sharma,C-015,2.4,5.0,False
+T-10833,2026-04-21,2026-04-21,Software,High,Deskside,Priya Sharma,C-017,1.5,5.0,False
+T-10834,2026-04-22,2026-04-22,Hardware,Low,Network Ops,Amara Okafor,C-040,3.4,4.0,False
+T-10835,2026-04-23,2026-04-23,Software,Low,Network Ops,Amara Okafor,C-006,0.9,,True
+T-10836,2026-04-26,2026-04-26,Network,Low,Deskside,Ethan Cole,C-028,4.6,5.0,False
+T-10837,2026-04-26,2026-04-28,Hardware,High,Network Ops,Mei Lin,C-039,19.5,5.0,False
+T-10838,2026-04-27,2026-04-27,Security,High,Deskside,Malik Johnson,C-027,2.2,,True
+T-10839,2026-04-29,2026-04-30,Network,Medium,Deskside,Malik Johnson,C-039,9.3,4.0,False
+T-10840,2026-04-29,2026-04-29,Hardware,Medium,Network Ops,Mei Lin,C-013,7.3,3.0,True
+T-10841,2026-04-30,2026-04-30,Security,Medium,Deskside,Diego Ramos,C-026,1.7,,False
+T-10842,2026-05-01,2026-05-01,Hardware,High,Deskside,Diego Ramos,C-031,0.7,3.0,False
+T-10843,2026-05-01,2026-05-01,Hardware,Low,Deskside,Ethan Cole,C-023,4.3,3.0,False
+T-10844,2026-05-04,2026-05-04,Security,Medium,Deskside,Priya Sharma,C-005,0.5,,True
+T-10845,2026-05-05,2026-05-05,Network,Low,Network Ops,Mei Lin,C-024,0.9,5.0,False
+T-10846,2026-05-05,2026-05-05,Accounts,High,Deskside,Sofia Reyes,C-010,6.7,5.0,False
+T-10847,2026-05-06,2026-05-06,Software,High,Network Ops,Naomi Redhouse,C-003,0.9,5.0,True
+T-10848,2026-05-06,2026-05-06,Software,Medium,Deskside,Priya Sharma,C-017,3.7,,False
+T-10849,2026-05-06,2026-05-06,Software,High,Deskside,Priya Sharma,C-016,2.6,5.0,False
+T-10850,2026-05-06,2026-05-06,Software,Medium,Deskside,Malik Johnson,C-038,0.4,4.0,True
+T-10851,2026-05-08,2026-05-08,Accounts,Medium,Deskside,Ethan Cole,C-009,3.8,2.0,True
+T-10852,2026-05-08,2026-05-08,Accounts,High,Network Ops,Amara Okafor,C-005,1.3,5.0,True
+T-10853,2026-05-12,2026-05-12,Network,Low,Deskside,Priya Sharma,C-036,7.6,4.0,False
+T-10854,2026-05-12,2026-05-12,Network,Critical,Deskside,Priya Sharma,C-032,6.3,4.0,True
+T-10855,2026-05-17,2026-05-17,Hardware,Low,Deskside,Sofia Reyes,C-002,7.5,5.0,False
+T-10856,2026-05-19,2026-05-21,Accounts,High,Network Ops,Mei Lin,C-034,16.7,,True
+T-10857,2026-05-21,2026-05-21,Hardware,Medium,Deskside,Diego Ramos,C-039,3.5,4.0,False
+T-10858,2026-05-22,2026-05-22,Hardware,High,Deskside,Malik Johnson,C-031,3.6,5.0,False
+T-10859,2026-05-22,2026-05-22,Network,High,Deskside,Diego Ramos,C-035,1.3,2.0,False
+T-10860,2026-05-22,2026-05-22,Accounts,High,Network Ops,Naomi Redhouse,C-020,4.2,2.0,False
+T-10861,2026-05-24,2026-05-25,Accounts,Medium,Network Ops,Amara Okafor,C-033,9.4,3.0,False
+T-10862,2026-05-25,2026-05-25,Accounts,Critical,Network Ops,Amara Okafor,C-037,3.3,5.0,False
+T-10863,2026-05-26,2026-05-29,Software,Low,Deskside,Ethan Cole,C-038,24.0,4.0,False
+T-10864,2026-05-28,2026-05-28,Accounts,Low,Deskside,Malik Johnson,C-006,3.2,3.0,False
+T-10865,2026-05-30,2026-05-30,Hardware,High,Deskside,Priya Sharma,C-017,1.3,,True
+T-10866,2026-05-31,2026-05-31,Accounts,High,Deskside,Priya Sharma,C-036,3.2,4.0,True
+T-10867,2026-05-31,2026-05-31,Security,Low,Deskside,Sofia Reyes,C-011,3.9,4.0,False
+T-10868,2026-06-02,2026-06-02,Hardware,Low,Deskside,Diego Ramos,C-021,0.7,4.0,False
+T-10869,2026-06-02,2026-06-02,Network,High,Deskside,Diego Ramos,C-021,1.7,5.0,False
+T-10870,2026-06-03,2026-06-03,Hardware,High,Deskside,Priya Sharma,C-020,4.9,5.0,False
+T-10871,2026-06-03,2026-06-03,Security,Critical,Deskside,Priya Sharma,C-028,1.2,5.0,False
+T-10872,2026-06-04,2026-06-04,Hardware,Medium,Network Ops,Mei Lin,C-006,6.0,,True
+T-10873,2026-06-04,2026-06-04,Software,Low,Network Ops,Amara Okafor,C-024,2.2,,False
+T-10874,2026-06-04,2026-06-04,Software,Medium,Deskside,Diego Ramos,C-024,2.3,,False
+T-10875,2026-06-05,2026-06-05,Hardware,Low,Deskside,Priya Sharma,C-030,2.6,,True
+T-10876,2026-06-06,2026-06-06,Hardware,Low,Deskside,Diego Ramos,C-033,5.8,5.0,False
+T-10877,2026-06-08,2026-06-08,Software,Critical,Deskside,Malik Johnson,C-028,0.4,2.0,False
+T-10878,2026-06-12,2026-06-12,Network,Medium,Network Ops,Amara Okafor,C-038,1.1,5.0,False
+T-10879,2026-06-12,2026-06-12,Security,High,Deskside,Malik Johnson,C-021,2.0,5.0,False
+T-10880,2026-06-13,2026-06-13,Software,Critical,Deskside,Sofia Reyes,C-031,0.6,5.0,False
+T-10881,2026-06-13,2026-06-13,Software,Low,Deskside,Sofia Reyes,C-028,6.7,4.0,False
+T-10882,2026-06-15,2026-06-15,Accounts,Critical,Deskside,Priya Sharma,C-036,3.2,3.0,False
+T-10883,2026-06-15,2026-06-15,Software,Low,Deskside,Diego Ramos,C-020,5.6,4.0,False
+T-10884,2026-06-15,2026-06-15,Software,Low,Network Ops,Amara Okafor,C-013,0.7,5.0,False
+T-10885,2026-06-16,2026-06-16,Network,Medium,Deskside,Malik Johnson,C-006,0.6,4.0,False
+T-10886,2026-06-16,2026-06-16,Network,Medium,Deskside,Malik Johnson,C-008,3.1,,True
+T-10887,2026-06-17,2026-06-17,Hardware,High,Deskside,Diego Ramos,C-031,2.8,5.0,True
+T-10888,2026-06-18,2026-06-18,Software,Medium,Deskside,Priya Sharma,C-018,6.5,4.0,True
+T-10889,2026-06-20,2026-06-21,Software,Medium,Deskside,Malik Johnson,C-010,9.7,2.0,False
+T-10890,2026-06-22,2026-06-22,Software,Medium,Deskside,Malik Johnson,C-030,1.1,3.0,False
+T-10891,2026-06-22,2026-06-22,Hardware,Medium,Network Ops,Mei Lin,C-036,1.1,4.0,True
+T-10892,2026-06-22,2026-06-22,Network,Low,Deskside,Malik Johnson,C-027,2.2,,True
+T-10893,2026-06-25,2026-06-25,Software,High,Network Ops,Amara Okafor,C-022,3.7,4.0,True
+T-10894,2026-06-25,2026-06-25,Software,High,Deskside,Malik Johnson,C-007,7.4,3.0,False
+T-10895,2026-06-28,2026-06-29,Network,Low,Deskside,Priya Sharma,C-040,8.8,3.0,False
+T-10896,2026-06-28,2026-06-28,Software,Low,Deskside,Ethan Cole,C-040,0.3,4.0,True
+T-10897,2026-06-29,2026-06-29,Hardware,Low,Deskside,Sofia Reyes,C-013,2.8,4.0,False
+T-10898,2026-06-29,2026-06-29,Accounts,Medium,Network Ops,Mei Lin,C-019,7.5,5.0,False
+T-10899,2026-06-30,2026-06-30,Software,Medium,Deskside,Sofia Reyes,C-003,2.7,3.0,True
+T-10900,2026-06-30,2026-06-30,Accounts,Medium,Network Ops,Mei Lin,C-040,1.0,4.0,True

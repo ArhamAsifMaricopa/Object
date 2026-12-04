@@ -1,0 +1,442 @@
+[
+  {
+    "client_id": "C-001",
+    "name": "Agave Family Dental",
+    "industry": "Healthcare",
+    "city": "Gilbert",
+    "seats": 108,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-002",
+    "name": "Camelback Kids Clinic",
+    "industry": "Healthcare",
+    "city": "Tempe",
+    "seats": 86,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-003",
+    "name": "Verde River Physical Therapy",
+    "industry": "Healthcare",
+    "city": "Surprise",
+    "seats": 110,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-004",
+    "name": "Sunrise Ridge Counseling",
+    "industry": "Healthcare",
+    "city": "Peoria",
+    "seats": 75,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-005",
+    "name": "Desert Bloom Optometry",
+    "industry": "Healthcare",
+    "city": "Glendale",
+    "seats": 44,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-006",
+    "name": "Mesquite Legal Group",
+    "industry": "Legal",
+    "city": "Scottsdale",
+    "seats": 10,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-007",
+    "name": "Fourth Avenue Law",
+    "industry": "Legal",
+    "city": "Gilbert",
+    "seats": 55,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-008",
+    "name": "Salt River Title",
+    "industry": "Legal",
+    "city": "Peoria",
+    "seats": 52,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-009",
+    "name": "Estrella Mediation Partners",
+    "industry": "Legal",
+    "city": "Peoria",
+    "seats": 20,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-010",
+    "name": "Roadrunner Charter Academy",
+    "industry": "Education",
+    "city": "Avondale",
+    "seats": 29,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-011",
+    "name": "Cholla Prep",
+    "industry": "Education",
+    "city": "Scottsdale",
+    "seats": 23,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-012",
+    "name": "Little Sprouts Preschool",
+    "industry": "Education",
+    "city": "Gilbert",
+    "seats": 92,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-013",
+    "name": "Palo Brea Tutoring",
+    "industry": "Education",
+    "city": "Tempe",
+    "seats": 9,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-014",
+    "name": "Cactus Flats Trading Post",
+    "industry": "Retail",
+    "city": "Gilbert",
+    "seats": 10,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-015",
+    "name": "Adobe Home Goods",
+    "industry": "Retail",
+    "city": "Surprise",
+    "seats": 8,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-016",
+    "name": "Sonoran Cycle Works",
+    "industry": "Retail",
+    "city": "Phoenix",
+    "seats": 35,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-017",
+    "name": "Thunderhead Outfitters",
+    "industry": "Retail",
+    "city": "Avondale",
+    "seats": 106,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-018",
+    "name": "Marigold Market",
+    "industry": "Retail",
+    "city": "Phoenix",
+    "seats": 50,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-019",
+    "name": "Copper Kettle Coffee",
+    "industry": "Retail",
+    "city": "Scottsdale",
+    "seats": 8,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-020",
+    "name": "Second Street Books",
+    "industry": "Retail",
+    "city": "Gilbert",
+    "seats": 23,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-021",
+    "name": "Valley Hearts Food Bank",
+    "industry": "Nonprofit",
+    "city": "Peoria",
+    "seats": 75,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-022",
+    "name": "Desert Paws Rescue",
+    "industry": "Nonprofit",
+    "city": "Phoenix",
+    "seats": 56,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-023",
+    "name": "New Roots Refugee Services",
+    "industry": "Nonprofit",
+    "city": "Avondale",
+    "seats": 91,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-024",
+    "name": "Bright Futures Mentoring",
+    "industry": "Nonprofit",
+    "city": "Avondale",
+    "seats": 76,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-025",
+    "name": "Gila Bend Fabrication",
+    "industry": "Manufacturing",
+    "city": "Glendale",
+    "seats": 63,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-026",
+    "name": "Redtail Precision Machining",
+    "industry": "Manufacturing",
+    "city": "Tempe",
+    "seats": 94,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-027",
+    "name": "Cactus Wren Signworks",
+    "industry": "Manufacturing",
+    "city": "Mesa",
+    "seats": 41,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2026
+    }
+  },
+  {
+    "client_id": "C-028",
+    "name": "Ironwood Cabinet Co",
+    "industry": "Manufacturing",
+    "city": "Avondale",
+    "seats": 60,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-029",
+    "name": "Pinnacle West Accounting",
+    "industry": "Finance",
+    "city": "Gilbert",
+    "seats": 120,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-030",
+    "name": "Ocotillo Tax Partners",
+    "industry": "Finance",
+    "city": "Surprise",
+    "seats": 79,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-031",
+    "name": "Mesa Verde Credit Advisors",
+    "industry": "Finance",
+    "city": "Peoria",
+    "seats": 106,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-032",
+    "name": "Quartz Rock Insurance",
+    "industry": "Finance",
+    "city": "Mesa",
+    "seats": 102,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-033",
+    "name": "Dry Heat Brewing",
+    "industry": "Hospitality",
+    "city": "Surprise",
+    "seats": 28,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-034",
+    "name": "Luna Azul Cantina",
+    "industry": "Hospitality",
+    "city": "Avondale",
+    "seats": 113,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-035",
+    "name": "Tumbleweed Event Hall",
+    "industry": "Hospitality",
+    "city": "Peoria",
+    "seats": 15,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-036",
+    "name": "Vista del Sol Suites",
+    "industry": "Hospitality",
+    "city": "Tempe",
+    "seats": 9,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-037",
+    "name": "Javelina Junction BBQ",
+    "industry": "Hospitality",
+    "city": "Phoenix",
+    "seats": 57,
+    "contract": {
+      "tier": "Standard",
+      "renewal_year": 2028
+    }
+  },
+  {
+    "client_id": "C-038",
+    "name": "Superstition Trail Tours",
+    "industry": "Hospitality",
+    "city": "Chandler",
+    "seats": 13,
+    "contract": {
+      "tier": "Basic",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-039",
+    "name": "Goldfield Property Group",
+    "industry": "Finance",
+    "city": "Avondale",
+    "seats": 81,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2027
+    }
+  },
+  {
+    "client_id": "C-040",
+    "name": "Papago Park Pediatrics",
+    "industry": "Healthcare",
+    "city": "Surprise",
+    "seats": 69,
+    "contract": {
+      "tier": "Premium",
+      "renewal_year": 2028
+    }
+  }
+]
